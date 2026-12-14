@@ -33,7 +33,7 @@ class AdvancedNotebookIntegrationTests(unittest.TestCase):
         from nablamath.calc.catalog import catalog
         from pathlib import Path
         contract = json.loads((Path(__file__).resolve().parents[2]/
-                                "src/nablamath/public_api.json").read_text())
+                                "src/nablamath/public_api.json").read_text(encoding="utf-8"))
         self.assertEqual(contract["catalog"], catalog())
 
 

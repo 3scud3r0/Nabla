@@ -4,6 +4,7 @@ import argparse
 import json
 import re
 import subprocess
+from collections import defaultdict
 from hashlib import sha256
 from pathlib import Path
 
@@ -51,11 +52,16 @@ def blobs(repo, entries):
 
 
 def inventory(root, pins, out):
+    if any(
+        not re.fullmatch(r"[A-Za-z0-9_-]+", pin["name"])
+        or not re.fullmatch(r"[a-f0-9]{40}", pin["revision"])
+        or pin["visibility"] != "public"
+        for pin in pins
+    ):
+        raise ValueError("Invalid public pin")
     out.mkdir(exist_ok=True)
     with (out / "source_manifest.jsonl").open("w", encoding="utf8") as manifest:
         for pin in pins:
-            if pin["visibility"] != "public":
-                raise ValueError("Public pins only")
             repo = root / pin["name"]
             entries = list(tree(repo, pin["revision"]))
             for entry, body in blobs(repo, entries):
@@ -88,6 +94,56 @@ def inventory(root, pins, out):
                 )
 
 
+def audit(root, pins, out):
+    """Group exact cross-repository matches and index historical deletion events."""
+    duplicates = defaultdict(list)
+    counts = {pin["name"]: pin["files"] for pin in pins}
+    with (out / "source_manifest.jsonl").open(encoding="utf8") as stream:
+        for row in map(json.loads, stream):
+            counts[row["repo"]] -= 1
+            if (
+                row["mode"].startswith("100")
+                and row["bytes"] >= 128
+                and "vendor-review" not in row["flags"]
+            ):
+                duplicates[row["sha256"]].append([row["repo"], row["path"]])
+    if any(counts.values()):
+        raise ValueError("Tree size disagreement")
+    groups = {h: v for h, v in duplicates.items() if len({x[0] for x in v}) > 1}
+    removed = []
+    for pin in pins:
+        name = pin["name"]
+        for rev in pin["deletion_commits"]:
+            if not re.fullmatch("[0-9a-f]{40}", rev):
+                raise ValueError("Unpinned history")
+            changes = git(
+                root / name,
+                "diff-tree",
+                "-r",
+                "-m",
+                "--no-commit-id",
+                "--no-renames",
+                "--diff-filter=D",
+                rev,
+            )
+            for change in changes.decode().splitlines():
+                fields, path = change.split("\t", 1)
+                removed.append(
+                    {
+                        "repository": name,
+                        "removed_in": rev,
+                        "prior_git_object": fields.split()[2],
+                        "suffix": Path(path).suffix[:12],
+                        "disposition": "historical metadata only",
+                    }
+                )
+    for filename, data in [
+        ("duplicates.json", groups),
+        ("removed_objects.json", removed),
+    ]:
+        (out / filename).write_text(json.dumps(data, indent=2) + "\n", encoding="utf8")
+
+
 def bundle(repo, revision, approved, destination):
     """Export only explicitly reviewed path + digest pairs from a pinned tree."""
     if not re.fullmatch("[a-f0-9]{40}", revision) or not approved:
@@ -107,7 +163,7 @@ def bundle(repo, revision, approved, destination):
                 re.IGNORECASE,
             )
             or b"\0" in data
-            or b"PRIVATE KEY-----" in data
+            or re.search(rb"PRIVATE KEY-{5}", data)
         ):
             raise ValueError("Restricted source")
         entry["sha256"] = sha256(data).hexdigest()
@@ -136,8 +192,8 @@ if __name__ == "__main__":
             args.output,
         )
     else:
-        inventory(
-            args.root,
-            json.loads(Path("provenance/repositories.json").read_text()),
-            args.output,
+        pins = json.loads(
+            Path("provenance/repositories.json").read_text(encoding="utf8")
         )
+        inventory(args.root, pins, args.output)
+        audit(args.root, pins, args.output)

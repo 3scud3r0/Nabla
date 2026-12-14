@@ -14,7 +14,7 @@
     "world.py": {"interfaces": ["Markov-Procedural/examples/language/grammar/main.mp", "Nova/legacy/crates/nova-automata/src/rle.rs","NablaClaw/src/nablaclaw/core/budget.py"], "method": ["Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab/src/intelligence/npu_core.js"]},
     "telemetry.py": {"interfaces": ["Snowy/src/game/Game.js","Flight-Simulator/src/physics.js","PyroWorks/src/model.js"]},
     "evidence.py": {"host": ["calc/receipt.py","network/objects.py","knowledge/graph.py"]},
-    "archive.py": {"host": ["network/store.py"], "interfaces": ["Evoloop/evoloop/experience.py"]},
+    "snapshots.py": {"host": ["network/store.py"], "interfaces": ["Evoloop/evoloop/experience.py"]},
     "package.py": {"host": ["genesis/portable.py","genesis/genome.py"]},
     "studio.py": {"host": ["genesis/evidence.py"]},
     "../modules/relativity.py": {"interfaces": ["NablaMath/nablamath/modules/relativity.py"], "host":["physics/relativity/special.py"]},

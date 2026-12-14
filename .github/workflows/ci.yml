@@ -17,6 +17,8 @@ jobs:
         run: bash scripts/setup_formal.sh
       - run: echo "$GITHUB_WORKSPACE/.venv/bin" >> "$GITHUB_PATH"
       - run: python -m pip install -e ".[test,formal,graphics,documents,data,research,federation]"
+      - name: Install CPU backend for the volumetric EXR contract
+        run: python -m pip install "torch>=2.4,<3" --index-url https://download.pytorch.org/whl/cpu
       - run: python tools/vision_readiness.py --output .nabla/vision-readiness/ci
       - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4
         if: always()
