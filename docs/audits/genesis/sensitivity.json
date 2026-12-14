@@ -1,0 +1,602 @@
+[
+  {
+    "world_and_law_seed": 0,
+    "neural_seed_start": 0,
+    "force_mse": 1.3798024892678324e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987097892890003,
+        "sd": 3.2171935092598457e-08
+      },
+      "tanh": {
+        "mean": 0.0849360355604667,
+        "sd": 0.0054750101590433165
+      },
+      "square": {
+        "mean": 0.022410612516987997,
+        "sd": 0.018308804491021097
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Seeds",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 1,
+    "neural_seed_start": 3,
+    "force_mse": 1.5347762477276223e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987090921095509,
+        "sd": 1.9599267200254178e-08
+      },
+      "tanh": {
+        "mean": 0.09027753580421939,
+        "sd": 0.0004728649018202366
+      },
+      "square": {
+        "mean": 0.058860447219646804,
+        "sd": 0.05055074905582776
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 2,
+    "neural_seed_start": 6,
+    "force_mse": 3.6449292831042356e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987091854753425,
+        "sd": 2.1197404426407467e-08
+      },
+      "tanh": {
+        "mean": 0.0904621833733819,
+        "sd": 0.00033131697235474925
+      },
+      "square": {
+        "mean": 0.07268550917659906,
+        "sd": 0.029308594209990428
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "DayNight",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 3,
+    "neural_seed_start": 9,
+    "force_mse": 1.114333672790432e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987087714923794,
+        "sd": 1.369712167672516e-09
+      },
+      "tanh": {
+        "mean": 0.08826930503915842,
+        "sd": 0.002783640198217043
+      },
+      "square": {
+        "mean": 0.037172979031567535,
+        "sd": 0.03344788282154746
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 4,
+    "neural_seed_start": 12,
+    "force_mse": 7.712693445010877e-06,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987092348495943,
+        "sd": 5.174200155171751e-08
+      },
+      "tanh": {
+        "mean": 0.08610182939402507,
+        "sd": 0.00554581676771332
+      },
+      "square": {
+        "mean": 0.08954320655785303,
+        "sd": 0.0007967894850120114
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 5,
+    "neural_seed_start": 15,
+    "force_mse": 3.1337863642374855e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987092736267732,
+        "sd": 7.766743234250493e-08
+      },
+      "tanh": {
+        "mean": 0.07832481020339926,
+        "sd": 0.017298897200359844
+      },
+      "square": {
+        "mean": 0.025270623747396012,
+        "sd": 0.04369176452863576
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Life",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 6,
+    "neural_seed_start": 18,
+    "force_mse": 1.4282009583098598e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987094225319667,
+        "sd": 4.39852672599489e-08
+      },
+      "tanh": {
+        "mean": 0.08908353292542824,
+        "sd": 0.001316502004417353
+      },
+      "square": {
+        "mean": 0.029139053222432654,
+        "sd": 0.021462998085597592
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "DayNight",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 7,
+    "neural_seed_start": 21,
+    "force_mse": 2.7949098853736374e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987098710863532,
+        "sd": 3.2379576075627535e-08
+      },
+      "tanh": {
+        "mean": 0.08237165633954896,
+        "sd": 0.011920076859528138
+      },
+      "square": {
+        "mean": 0.029858189395617973,
+        "sd": 0.046380129215353144
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Life",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 8,
+    "neural_seed_start": 24,
+    "force_mse": 2.3669283645273288e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987090302512395,
+        "sd": 1.3994714896081712e-08
+      },
+      "tanh": {
+        "mean": 0.08948980109848995,
+        "sd": 0.0014192220101742479
+      },
+      "square": {
+        "mean": 0.03010246496238645,
+        "sd": 0.05189401676066766
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 9,
+    "neural_seed_start": 27,
+    "force_mse": 1.2930047683073673e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987091346791241,
+        "sd": 5.2204286738918046e-08
+      },
+      "tanh": {
+        "mean": 0.08637769213585784,
+        "sd": 0.007555792461870872
+      },
+      "square": {
+        "mean": 0.05505302185037306,
+        "sd": 0.04827012351679375
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Seeds",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 10,
+    "neural_seed_start": 30,
+    "force_mse": 9.34580316550064e-06,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987096653477275,
+        "sd": 8.1237137573021e-08
+      },
+      "tanh": {
+        "mean": 0.08960132864814147,
+        "sd": 0.0018992657120192843
+      },
+      "square": {
+        "mean": 0.04628250286343161,
+        "sd": 0.04196649945990652
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "DayNight",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 11,
+    "neural_seed_start": 33,
+    "force_mse": 2.899212946504378e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987087796978244,
+        "sd": 1.48430790051368e-09
+      },
+      "tanh": {
+        "mean": 0.08644824287489822,
+        "sd": 0.005580696468354051
+      },
+      "square": {
+        "mean": 0.022628980958797052,
+        "sd": 0.03157479219715299
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Seeds",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 12,
+    "neural_seed_start": 36,
+    "force_mse": 1.528018912464352e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.0898708935656975,
+        "sd": 4.881390178998757e-09
+      },
+      "tanh": {
+        "mean": 0.09084483062950133,
+        "sd": 0.0011664780407697833
+      },
+      "square": {
+        "mean": 0.02550132696352174,
+        "sd": 0.028299060473781567
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Seeds",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 13,
+    "neural_seed_start": 39,
+    "force_mse": 3.280138351986409e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987089756280427,
+        "sd": 2.8884670505163737e-08
+      },
+      "tanh": {
+        "mean": 0.08938724819407878,
+        "sd": 0.001748744161483447
+      },
+      "square": {
+        "mean": 0.003627782811598961,
+        "sd": 0.00588960040275603
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Life",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 14,
+    "neural_seed_start": 42,
+    "force_mse": 6.818147450411328e-06,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987092833155165,
+        "sd": 7.743802369001517e-08
+      },
+      "tanh": {
+        "mean": 0.08697750861511859,
+        "sd": 0.003940891170792421
+      },
+      "square": {
+        "mean": 0.035224597634079896,
+        "sd": 0.048074577257094575
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "DayNight",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 15,
+    "neural_seed_start": 45,
+    "force_mse": 1.4371952357836107e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987092487776936,
+        "sd": 4.4602144591082346e-08
+      },
+      "tanh": {
+        "mean": 0.09024136485546073,
+        "sd": 0.00040870625167299576
+      },
+      "square": {
+        "mean": 0.08837074449474185,
+        "sd": 0.0032581604116713133
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 16,
+    "neural_seed_start": 48,
+    "force_mse": 2.324634290463981e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987091637829829,
+        "sd": 7.203147684907697e-08
+      },
+      "tanh": {
+        "mean": 0.08800742333861158,
+        "sd": 0.002419955572696116
+      },
+      "square": {
+        "mean": 0.05693279451548521,
+        "sd": 0.04942918937301572
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Life",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 17,
+    "neural_seed_start": 51,
+    "force_mse": 1.5493477461637727e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987094357451371,
+        "sd": 7.259393701691844e-08
+      },
+      "tanh": {
+        "mean": 0.0816361637943681,
+        "sd": 0.015076055299683444
+      },
+      "square": {
+        "mean": 0.04507309239330323,
+        "sd": 0.042913525642358785
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Seeds",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 18,
+    "neural_seed_start": 54,
+    "force_mse": 8.699303487719387e-06,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987099869282698,
+        "sd": 1.8311548654925005e-08
+      },
+      "tanh": {
+        "mean": 0.08872173212436027,
+        "sd": 0.003941060352524061
+      },
+      "square": {
+        "mean": 0.00034526990801179395,
+        "sd": 0.00047725391864486083
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 19,
+    "neural_seed_start": 57,
+    "force_mse": 1.5618548446934903e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987094036621303,
+        "sd": 6.902848833672858e-08
+      },
+      "tanh": {
+        "mean": 0.07551378278676582,
+        "sd": 0.01527630330599433
+      },
+      "square": {
+        "mean": 0.05389185804771165,
+        "sd": 0.04725907584149636
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "DayNight",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 20,
+    "neural_seed_start": 60,
+    "force_mse": 4.408897279272975e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987092384408495,
+        "sd": 6.32586780812821e-08
+      },
+      "tanh": {
+        "mean": 0.08808472668778156,
+        "sd": 0.001623006540060868
+      },
+      "square": {
+        "mean": 0.02939202079618241,
+        "sd": 0.05037958606356447
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 21,
+    "neural_seed_start": 63,
+    "force_mse": 4.2503932403482734e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987087738201344,
+        "sd": 1.6275113583318017e-09
+      },
+      "tanh": {
+        "mean": 0.09014028545963257,
+        "sd": 0.00032995370748021874
+      },
+      "square": {
+        "mean": 0.030064340481986647,
+        "sd": 0.05141188625866621
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 22,
+    "neural_seed_start": 66,
+    "force_mse": 1.5590403661194814e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987097012538517,
+        "sd": 4.664056141443575e-08
+      },
+      "tanh": {
+        "mean": 0.08774048094794923,
+        "sd": 0.0005593834387344885
+      },
+      "square": {
+        "mean": 0.019359169574352714,
+        "sd": 0.03341726283248944
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "HighLife",
+    "probes": 2,
+    "world_accepted": true
+  },
+  {
+    "world_and_law_seed": 23,
+    "neural_seed_start": 69,
+    "force_mse": 1.3289610359169396e-05,
+    "force_accepted": true,
+    "rollout_accepted": true,
+    "neural_means": {
+      "linear": {
+        "mean": 0.08987092620465828,
+        "sd": 5.172355610987383e-08
+      },
+      "tanh": {
+        "mean": 0.08933748322042509,
+        "sd": 0.002302442994869252
+      },
+      "square": {
+        "mean": 0.0005463791772970076,
+        "sd": 0.0009345070516198517
+      }
+    },
+    "neural_accepted": true,
+    "world_rule": "Life",
+    "probes": 2,
+    "world_accepted": true
+  }
+]
