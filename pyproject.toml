@@ -62,6 +62,7 @@ where = ["src"]
 [tool.setuptools.package-data]
 "nablamath.graphics" = ["vendor/*.js", "vendor/*.txt", "vendor/*.json"]
 "nablamath.desktop" = ["index.html"]
+"nablamath.genesis" = ["LICENSE.txt"]
 "nablamath" = ["compatibility.json", "public_api.json", "msc_coverage.json", "mathematical_expansion.json"]
 "nablamath.publishing" = ["templates/*.typ"]
 
