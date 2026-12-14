@@ -1,0 +1,629 @@
+{
+  "Alem-do-Voto": {
+    "status": "indexed",
+    "anchors": {
+      "connectors/": true,
+      "supabase/": true,
+      "assets/app-*.js": true,
+      "tests/audit-rules.test.mjs": true,
+      "tests/live-data-contract.test.mjs": true,
+      "tests/provenance-demo.test.mjs": true,
+      "tests/xray.test.mjs": true,
+      "MANIFEST.sha256": true
+    }
+  },
+  "AlphaGeometry-Engine-Clone": {
+    "status": "indexed",
+    "anchors": {
+      "geoforge.py": true,
+      "geoforge_prover/": true,
+      "geoforge_search/": true,
+      "geoforge_upgrade_suite/": true,
+      "geoforge_benchmarks/": true,
+      "vendor/alphageometry2_symbolic/": true,
+      "docs/IMPLEMENTATION_STATUS_2026_10.md": true,
+      "docs/QUALITY_GATES.md": true,
+      "auditoria_450/": true
+    }
+  },
+  "Ciencia-da-Computacao-do-0": {
+    "status": "indexed",
+    "anchors": {}
+  },
+  "civ-inkline-town": {
+    "status": "indexed",
+    "anchors": {
+      "civilizacao_v6.ts": true,
+      "docs/civ-genesis-v7.md": true,
+      "docs/mayor-plan.md": true,
+      "docs/balance-model.md": true
+    }
+  },
+  "Classificacao-Pneumonia-Viral-e-Bacteriana-XRay-CNN": {
+    "status": "indexed",
+    "anchors": {
+      "Projeto_Pneumonia_CNN.ipynb": true
+    }
+  },
+  "CNGE": {
+    "status": "indexed",
+    "anchors": {
+      "cnge_engine/": true,
+      "cnge_v2/core_dynamics/hamiltonian_surrogate.py": true,
+      "cnge_v2/core_dynamics/symplectic_lora.py": true,
+      "cnge_v2/manifold/canonical_symplectic.py": true,
+      "cnge_v2/manifold/variational_autoencoder.py": true,
+      "cnge_v2/solvers/implicit_midpoint.py": true,
+      "cnge_v2/solvers/kalman_manifold_filter.py": true,
+      "cnge_v2/symbolic_distiller/constrained_stlsq.py": true,
+      "cnge_v2/symbolic_distiller/functional_dictionary.py": true,
+      "cnge_v2/symmetry_engine/gauge_fixed_noether.py": true,
+      "cnge_v2/symmetry_engine/lie_bracket_algebra.py": true,
+      "cnge_v2/execution/streaming_pipeline.py": true,
+      "cnge_v2/execution/live_orchestrator.py": true,
+      "cnge_v2/execution/observation_history.py": true,
+      "cnge_v2/verification/": true,
+      "docs/V2_RESULTS.md": true,
+      "docs/V2_VALIDATION.md": true
+    }
+  },
+  "Evoloop": {
+    "status": "indexed",
+    "anchors": {
+      "evoloop/agent.py": true,
+      "evoloop/evolution.py": true,
+      "evoloop/consolidate.py": true,
+      "evoloop/evaluator.py": true,
+      "evoloop/experience.py": true,
+      "evoloop/forge.py": true,
+      "evoloop/harness.py": true,
+      "evoloop/isolation.py": true,
+      "evoloop/loop.py": true,
+      "evoloop/macro_forge.py": true,
+      "evoloop/embed.py": true,
+      "third_party/gepa/": true,
+      "docs/LIMITATIONS.md": true,
+      "tests/": true
+    }
+  },
+  "Flight-Simulator": {
+    "status": "indexed",
+    "anchors": {
+      "src/engine/": true,
+      "src/engine/dynamics.js": true,
+      "src/engine/airframes.js": true,
+      "src/engine/generation.js": true,
+      "src/atmosphere.js": true,
+      "src/aircraft-model.js": true,
+      "src/aurora.js": true,
+      "src/asset-library.js": true,
+      "src/asset-manifest.js": true,
+      "tests/": true,
+      "docs/ARCHITECTURE.md": true,
+      "docs/ENGINE_180.md": true
+    }
+  },
+  "Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab": {
+    "status": "indexed",
+    "anchors": {
+      "src/compute/gpu_fabric.js": true,
+      "src/compute/logic_eval.wgsl": true,
+      "src/core/assembler.js": true,
+      "src/core/cpu_state.js": true,
+      "src/core/cpu_worker.js": true,
+      "src/core/linker.js": true,
+      "src/export/verilog.js": true,
+      "src/hdl/netlist_graph.js": true,
+      "src/intelligence/npu_core.js": true,
+      "tests/research.test.mjs": true,
+      "docs/RESEARCH_NOTES.md": true
+    }
+  },
+  "Machine-Learning-Algorithms-and-Techniques": {
+    "status": "indexed",
+    "anchors": {
+      "base.py": true,
+      "registry.py": true,
+      "pipeline.py": true,
+      "preprocessing.py": true,
+      "postprocessing.py": true,
+      "linear_regression.py": true,
+      "logistic_regression.py": true,
+      "decision_tree.py": true,
+      "random_forest.py": true,
+      "svm.py": true,
+      "knn.py": true,
+      "adaptive_ensemble.py": true,
+      "advanced_architectures.py": true,
+      "advanced_neural_nets.py": true,
+      "advanced_neural_networks.py": true,
+      "advanced_rl.py": true,
+      "automl.py": true,
+      "advanced_automl.py": true,
+      "markov_chains.py": true,
+      "monte_carlo.py": true,
+      "meta_learning.py": true,
+      "model_interpretability.py": true,
+      "neural_symbolic_engine.py": true,
+      "online_learning.py": true,
+      "reinforcement_learning.py": true,
+      "synthetic_data_engine.py": true,
+      "transformer.py": true,
+      "transformer_squared.py": true,
+      "self_attention_ensemble.py": true,
+      "rl_optimizer.py": true
+    }
+  },
+  "Markov-Procedural": {
+    "status": "indexed",
+    "anchors": {
+      "procedural.py": true,
+      "original/": true,
+      "docs/studio-worker.js": true,
+      "docs/studio.js": true,
+      "docs/fallback.js": true,
+      "docs/vendor/": true,
+      "LANGUAGE_SPEC.md": true,
+      "PROCEDURAL_CORE.md": true,
+      "tests/": true,
+      "validation/": true
+    }
+  },
+  "MLib": {
+    "status": "indexed",
+    "anchors": {
+      "LeanML.lean": true,
+      "LeanML/Information/": true,
+      "LeanML/Optimization/": true,
+      "LeanML/LearningTheory/": true,
+      "LeanML/Representation/": true,
+      "LeanML/Robustness/": true,
+      "LeanML/Generative/": true,
+      "LeanML/Reinforcement/": true,
+      "LeanML/Privacy/": true,
+      "LeanML/Reliability/": true,
+      "LeanML/Programs/": true,
+      "LeanML/GameTheory/": true,
+      "LeanMLTest/": true,
+      "tests/godel/": true,
+      "scripts/check.sh": true,
+      "scripts/check_godel.sh": true,
+      "scripts/check_proofs.py": true,
+      "lakefile.lean": true,
+      "lake-manifest.json": true
+    }
+  },
+  "my-skills": {
+    "status": "indexed",
+    "anchors": {
+      "first-principles-implementation/": true,
+      "scientific-validation/": true,
+      "formal-proof-planning/": true,
+      "benchmark-design/": true,
+      "claim-calibration/": true,
+      "verification-planning/": true,
+      "architecture-deepening/": true,
+      "data-provenance/": true,
+      "reproducible-research/": true,
+      "math-rigor/": true,
+      "security-audit/": true,
+      "simulation-validation/": true,
+      "ml-experiment-audit/": true,
+      "performance-engineering/": true,
+      "release-readiness/": true,
+      "dependency-source-audit/": true,
+      "simplify/": true
+    }
+  },
+  "Nabla": {
+    "status": "host",
+    "anchors": {
+      "src/nablamath/": true,
+      "src/nablamath/calc/catalog.py": true,
+      "src/nablamath/calc/session.py": true,
+      "src/nablamath/calc/receipt.py": true,
+      "src/nablamath/math/": true,
+      "src/nablamath/autodiff/": true,
+      "src/nablamath/compiler/": true,
+      "src/nablamath/backends/": true,
+      "src/nablamath/formal/": true,
+      "src/nablamath/discovery/": true,
+      "src/nablamath/knowledge/": true,
+      "src/nablamath/evolution/": true,
+      "src/nablamath/falsifier/": true,
+      "src/nablamath/forge/": true,
+      "src/nablamath/gpu/": true,
+      "src/nablamath/hpc/": true,
+      "src/nablamath/graphics/": true,
+      "src/nablamath/domains/": true,
+      "src/nablamath/datasets/": true,
+      "src/nablamath/agents/": true,
+      "src/nablamath/desktop/": true,
+      "lean/": true,
+      "protocol/": true,
+      "sdk/": true,
+      "plugins/": true,
+      "services/": true,
+      "benchmarks/": true,
+      "examples/": true,
+      "tests/": true,
+      "docs/": true,
+      "legacy/": true,
+      "vision.md": true,
+      "vision1.md": true
+    }
+  },
+  "Nabla-Engine": {
+    "status": "indexed",
+    "anchors": {
+      "src/renderer/": true,
+      "src/gi/": true,
+      "src/materials/": true,
+      "src/assets/": true,
+      "src/engine.rs": true,
+      "src/meshlet.rs": true,
+      "src/profiler.rs": true,
+      "src/editor.rs": true,
+      "shaders/": true,
+      "Cargo.toml": true
+    }
+  },
+  "Nabla-Render": {
+    "status": "indexed",
+    "anchors": {
+      ".bootstrap/": true,
+      "README.md": true
+    }
+  },
+  "Nabla1": {
+    "status": "indexed",
+    "anchors": {}
+  },
+  "NablaClaw": {
+    "status": "indexed",
+    "anchors": {
+      "src/nablaclaw/core/": true,
+      "src/nablaclaw/adapters/": true,
+      "src/nablaclaw/channels/": true,
+      "src/nablaclaw/skills/": true,
+      "src/nablaclaw/agents/": true,
+      "src/nablaclaw/chat/": true,
+      "src/nablaclaw/desktop/": true,
+      "src/nablaclaw/web/": true,
+      "tests/": true,
+      "runtime.py": false,
+      "harness.py": false,
+      "agent_factory.py": false,
+      "permissions.py": false,
+      "budget.py": false,
+      "lifecycle.py": false,
+      "session.py": false,
+      "workflow.py": false,
+      "telemetry.py": false
+    }
+  },
+  "NablaMath": {
+    "status": "indexed",
+    "anchors": {
+      "nablamath/core.py": true,
+      "nablamath/engine.py": true,
+      "nablamath/modules/": true,
+      "nablamath/physics/": true,
+      "nablamath/build/": true,
+      "nablamath/render/": true,
+      "nablamath/reporting/": true,
+      "nablamath/utils/": true,
+      "NablaMath_All_Modules_LaTeX_Professional.py": true,
+      "tests/": true
+    }
+  },
+  "NablaTester": {
+    "status": "indexed",
+    "anchors": {
+      "src/nablatester/detectors.py": true,
+      "src/nablatester/autofix.py": true,
+      "src/nablatester/interprocedural.py": true,
+      "src/nablatester/engine.py": true,
+      "src/nablatester/rule_engine.py": true,
+      "src/nablatester/quality_gate.py": true,
+      "src/nablatester/sarif_writer.py": true,
+      "src/nablatester/pdf_writer.py": true,
+      "src/nablatester/rules/": true,
+      "src/bugsuite/": true,
+      "tests/": true
+    }
+  },
+  "Neural-Improvement": {
+    "status": "indexed",
+    "anchors": {
+      "ast_program_synthesis.py": false,
+      "ast_candidate_runtime.py": false,
+      "ast_formal_gate.py": false,
+      "ast_mcts.py": false,
+      "ast_performance_profiler.py": false,
+      "ast_runtime_harness.py": false,
+      "function_ast.py": false,
+      "function_evaluator.py": false,
+      "function_mcts.py": false,
+      "egraph_synthesis.py": false,
+      "typed_program.py": false,
+      "grammar.py": false,
+      "gpu_program_evaluator.py": false,
+      "gpu_falsifier.py": false,
+      "repository_transaction.py": false,
+      "repository_improver.py": false,
+      "search_driven_improver.py": false,
+      "sovereign_improver.py": false,
+      "recursive_self_improvement.py": false,
+      "whole_program_pdg.py": false,
+      "oracle_coevolution.py": false,
+      "triton_kernel_compiler.py": false,
+      "hierarchical_abstraction_search.py": false,
+      "tests/": true
+    }
+  },
+  "Neural-Lab": {
+    "status": "indexed",
+    "anchors": {
+      "ouroboros-engine/ouroboros/": true,
+      "ouroboros-engine/configs/": true,
+      "ouroboros-engine/data/": true,
+      "ouroboros-engine/docs/": true,
+      "ouroboros-engine/tests/": true,
+      "ouroboros-engine/validation-v3/": true,
+      "ouroboros-engine/third_party/": true
+    }
+  },
+  "Neuralis": {
+    "status": "indexed",
+    "anchors": {
+      "apps/web/src/engine/": true,
+      "apps/web/src/features/": true,
+      "apps/desktop/src-tauri/": true,
+      "packages/protocol/": true,
+      "packages/axislab/": true,
+      "packages/axislab/src/axislab_poc/": true,
+      "services/api/src/neuralis/": true,
+      "network.ts": false,
+      "dense-model.ts": false,
+      "cnn.ts": false,
+      "gru.ts": false,
+      "transformer.ts": false,
+      "optimizers.ts": false,
+      "gridworld.ts": false,
+      "bandit.ts": false,
+      "analysis/representations.py": false,
+      "analysis/sae.py": false,
+      "analysis/statistics.py": false,
+      "analysis/experiments.py": false
+    }
+  },
+  "NeuralMathSite": {
+    "status": "indexed",
+    "anchors": {
+      "python/attention.py": true,
+      "python/builder.py": true,
+      "python/foundation_runner.py": true,
+      "python/grade.py": true,
+      "python/journey.py": true,
+      "python/research.py": true,
+      "python/transformer.py": true,
+      "python/test_research.py": true,
+      "python/test_foundations.py": true,
+      "python/test_academy.py": true,
+      "src/math-models.js": true,
+      "src/mathematics.js": true,
+      "src/labs.js": true,
+      "src/advanced-labs.js": true,
+      "src/lessons.js": true,
+      "src/advanced-lessons.js": true,
+      "src/deeper-math.js": true,
+      "src/python-worker.js": true,
+      "src/python-editor.js": true,
+      "src/investigation.js": true,
+      "src/training.js": true,
+      "src/spatial.js": true,
+      "docs/CURRICULUM.md": true,
+      "docs/KNOWLEDGE_GRAPH.md": true,
+      "docs/MATHEMATICAL_VALIDATION.md": true,
+      "docs/RESEARCH_METHODOLOGY.md": true
+    }
+  },
+  "Neuron": {
+    "status": "indexed",
+    "anchors": {
+      "python/neuron.py": true,
+      "rust/neuron.rs": true
+    }
+  },
+  "NeuroOS": {
+    "status": "indexed",
+    "anchors": {}
+  },
+  "Nextorch": {
+    "status": "indexed",
+    "anchors": {
+      "nextorch/core/": true,
+      "nextorch/engine/": true,
+      "nextorch/evolution/": true,
+      "nextorch/formal/": true,
+      "nextorch/core/manifold.py": true,
+      "nextorch/core/tensor.py": true,
+      "nextorch/engine/latent_ttc.py": true,
+      "nextorch/evolution/net2net.py": true,
+      "nextorch/evolution/replay_buffer.py": true,
+      "nextorch/core/orange_bridge.py": true,
+      "tests/": true
+    }
+  },
+  "Nova": {
+    "status": "indexed",
+    "anchors": {
+      "legacy/Cargo.toml": true,
+      "legacy/crates/nova-core/": true,
+      "legacy/crates/nova-automata/": true,
+      "legacy/crates/nova-cognition/": true,
+      "legacy/crates/nova-evolution/": true,
+      "legacy/crates/nova-physics/": true,
+      "legacy/crates/nova-fusion/": true,
+      "legacy/crates/nova-gpu/": true,
+      "legacy/crates/nova-science/": true,
+      "legacy/crates/nova-substrates/": true,
+      "legacy/crates/nova-spatial/": true,
+      "legacy/crates/nova-storage/": true,
+      "legacy/crates/nova-render/": true,
+      "legacy/crates/nova-vm/": true,
+      "legacy/crates/nova-pvm/": true,
+      "legacy/crates/nova-ipc/": true,
+      "legacy/crates/nova-ffi/": true,
+      "legacy/crates/nova-python/": true,
+      "legacy/configs/cortex/": true,
+      "legacy/docs/native/": true
+    }
+  },
+  "Observatorio-Astrologico": {
+    "status": "indexed",
+    "anchors": {
+      ".site-src/chart-core.js": true,
+      ".site-src/core-worker.js": true,
+      ".site-src/core-rpc.js": true,
+      ".site-src/traditional-engine.js": true,
+      ".site-src/research-core.test.js": true,
+      ".site-src/forecast-core.js": true,
+      ".site-src/reference-maps.test.js": true,
+      ".site-src/": true
+    }
+  },
+  "Omega": {
+    "status": "indexed",
+    "anchors": {
+      "omega_selfhost/compiler.omega": true,
+      "omega/": true,
+      "omega/algebra.py": true,
+      "omega/autodiff.py": true,
+      "omega/autodiff_tensor.py": true,
+      "omega/certified_graph.py": true,
+      "omega/certified_proof.py": true,
+      "omega/certify.py": true,
+      "omega/equivalence.py": true,
+      "omega/exportar_lean.py": true,
+      "omega/rational_pruning.py": true,
+      "omega/real_graph.py": true,
+      "omega/real_native.py": true,
+      "omega_core/": true,
+      "omega_zk/": true,
+      "omega_singularity/": true,
+      "kernel/": true,
+      "kernel/native/": true,
+      "kernel/omega/": true,
+      "std/": true,
+      "sovereign/": true,
+      "hardware/": true,
+      "ciencia/": true,
+      "testes/": true,
+      "scripts/": true
+    }
+  },
+  "Omega-OS": {
+    "status": "indexed",
+    "anchors": {
+      "src/mmu.c": true,
+      "src/runtime.c": true,
+      "src/ipc.c": true,
+      "src/jit.c": true,
+      "src/admission.c": true,
+      "src/bytecode.c": true,
+      "src/cortex_pager.c": true,
+      "src/xstate.c": true,
+      "src/proof_sched.c": true,
+      "src/rational.c": true,
+      "src/consensus.c": true,
+      "src/sls.c": true,
+      "src/virtio_blk.c": true,
+      "src/net.c": true,
+      "src/vm.c": true,
+      "include/": true,
+      "user/omega/cortex.c": true,
+      "user/omega/driver.c": true,
+      "user/omega/incubator.c": true,
+      "tests/cortex_reference.py": true,
+      "tests/cortex_validation.py": true,
+      "tests/cortex_scale.py": true,
+      "tests/boot_test.py": true,
+      "tests/jit_test.py": true,
+      "Makefile": true
+    }
+  },
+  "Procedural": {
+    "status": "indexed",
+    "anchors": {
+      "procedural.py": true,
+      "procedural_lab/compiler.py": true,
+      "procedural_lab/bytecode.py": true,
+      "procedural_lab/vm.py": true,
+      "procedural_lab/runner.py": true,
+      "procedural_lab/backends.py": true,
+      "procedural_lab/artifacts.py": true,
+      "procedural_lab/geometry.py": true,
+      "procedural_lab/project.py": true,
+      "procedural_lab/experiments/": true,
+      "tests/": true
+    }
+  },
+  "Proteus": {
+    "status": "indexed",
+    "anchors": {
+      "src/proteus/core/": true,
+      "src/proteus/learning/": true,
+      "src/proteus/memory/": true,
+      "src/proteus/cognition/": true,
+      "src/proteus/environments/": true,
+      "src/proteus/research/": true,
+      "src/proteus/evolution/": true,
+      "src/proteus/evaluation/": true,
+      "src/proteus/safety/": true,
+      "tests/": true
+    }
+  },
+  "PyroWorks": {
+    "status": "indexed",
+    "anchors": {
+      "src/engine.js": true,
+      "src/gpu-engine.js": true,
+      "src/model.js": true,
+      "src/app.js": true,
+      "src/next-main.js": true,
+      "test/": true,
+      "docs/VISION.md": true
+    }
+  },
+  "Snowy": {
+    "status": "indexed",
+    "anchors": {
+      "src/game/": true,
+      "src/world/": true,
+      "src/rendering/": true,
+      "src/rider/": true,
+      "src/snow/": true,
+      "core.js": true,
+      "tests/": true
+    }
+  },
+  "Trabalho-UNINTER-Portfolio": {
+    "status": "indexed",
+    "anchors": {
+      "index.html": true,
+      "portfolio.html": true,
+      "formacao.html": true,
+      "contato.html": true,
+      "css/": true,
+      "js/main.js": true,
+      "js/contact-form.js": true,
+      "js/matrix-rain.js": true,
+      "js/portfolio-filter.js": true,
+      "js/timeline-animation.js": true,
+      "js/typewriter.js": true,
+      "Perceptron.xlsx": true
+    }
+  }
+}

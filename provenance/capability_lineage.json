@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "pins": "repositories.json",
+  "host": "Nabla",
+  "package": "src/nablamath/genesis",
+  "policy": "External references describe data contracts and methodological comparisons. No upstream code copied.",
+  "implementations": {
+    "genome.py": {"host": ["calc/catalog.py", "calc/session.py", "math/polynomials/univariate.py", "compiler/ir.py"], "interfaces": ["Procedural/procedural_lab/backends.py"]},
+    "synthesis.py": {"host": ["math/calculus/rational_functions.py", "compiler/backends.py"], "interfaces": ["Neural-Improvement/nexus_m/evolution_cli.py"]},
+    "omega.py": {"interfaces": ["Omega/exemplos/primeiro_programa.omega"]},
+    "bridges.py": {"interfaces": ["MLib/tools/godel/program_parser.hpp", "AlphaGeometry-Engine-Clone/geoforge_deterministic_example_proof.json", "Nextorch/examples/transitivity.json"]},
+    "science.py": {"host": ["discovery/symbolic_regression.py"], "interfaces": ["Omega/exemplos/ciencia/oscilador.json"], "method": ["CNGE/tests/test_symplectic_invariance.py"]},
+    "learning.py": {"host": ["autodiff/api.py"], "interfaces": ["Neuralis/services/api/src/neuralis/core/schemas.py"], "method": ["Proteus/src/proteus/evaluation/retention.py","Neuron/python/neuron.py","NeuralMathSite/src/training.js"]},
+    "world.py": {"interfaces": ["Markov-Procedural/examples/language/grammar/main.mp", "Nova/legacy/crates/nova-automata/src/rle.rs","NablaClaw/src/nablaclaw/core/budget.py"], "method": ["Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab/src/intelligence/npu_core.js"]},
+    "telemetry.py": {"interfaces": ["Snowy/src/game/Game.js","Flight-Simulator/src/physics.js","PyroWorks/src/model.js"]},
+    "evidence.py": {"host": ["calc/receipt.py","network/objects.py","knowledge/graph.py"]},
+    "snapshots.py": {"host": ["network/store.py"], "interfaces": ["Evoloop/evoloop/experience.py"]},
+    "package.py": {"host": ["genesis/portable.py","genesis/genome.py"]},
+    "studio.py": {"host": ["genesis/evidence.py"]},
+    "../modules/relativity.py": {"interfaces": ["NablaMath/nablamath/modules/relativity.py"], "host":["physics/relativity/special.py"]},
+    "../../../tools/genesis_conformance.py": {"interfaces":["Alem-do-Voto/MANIFEST.sha256", "Neural-Lab/ouroboros-engine/data/v2/tasks/novel_affine.json"]}
+  }
+}

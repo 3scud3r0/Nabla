@@ -1,0 +1,78 @@
+{
+  "sources": [
+    {
+      "repository": "Procedural",
+      "path": "examples/arithmetic.json",
+      "revision": "c80e36023976e199f7721b0d28b8a25ed234c24a",
+      "sha256": "80eb6bf0906113dc107d3078e14fb663aa9a5e34277e65a5419a62001bcc9234"
+    },
+    {
+      "repository": "Neural-Improvement",
+      "path": "examples/evolution_problem.json",
+      "revision": "61665bf8fcb411f22d6c3336435ef0d0a0b435f8",
+      "sha256": "36d6b2ac2fc52355880c969b86e742a4fce6bb9b8759a9a6c11a3a30c55b1c39"
+    },
+    {
+      "repository": "AlphaGeometry-Engine-Clone",
+      "path": "geoforge_deterministic_example_proof.json",
+      "revision": "88e10d9b6923e425f2c91b97f39447e760c35915",
+      "sha256": "7d260a3e3c9e7b5b7b61016077fdd3a687b12e8c482d9d23a5ae29e13dd243c0"
+    },
+    {
+      "repository": "Omega",
+      "path": "exemplos/ciencia/oscilador.json",
+      "revision": "47dd6a20f1699ac6e54ece82397ae64fa78493c4",
+      "sha256": "85142d98d242ed9acc761342557cf67e09c00a71f42ae4aa74fcc636843941f9"
+    },
+    {
+      "repository": "Neural-Lab",
+      "path": "ouroboros-engine/data/v2/tasks/novel_affine.json",
+      "revision": "2d06f4c9dbf5bcce50862f9d90e38a6093e59142",
+      "sha256": "e65118f46b3d80a16f0b4891b096c2a70541fcc757542b85af30e2471e0f808e"
+    },
+    {
+      "repository": "Markov-Procedural",
+      "path": "examples/language/grammar/main.mp",
+      "revision": "b91f26d3eb13f585c7eed47873467684f8e01971",
+      "sha256": "f70736516ae8dbe449d2a1c94e7bfa5d2a709db00dd3dbd4691364fb07f8ef40"
+    },
+    {
+      "repository": "Alem-do-Voto",
+      "path": "MANIFEST.sha256",
+      "revision": "6cbe07416c9eb47f8facf9852bfaafd62e3be653",
+      "sha256": "af324d8eafb9377ed976506dad4703d6f025196119df1a6aca3c1c83cca702f2"
+    },
+    {
+      "repository": "Omega",
+      "path": "exemplos/primeiro_programa.omega",
+      "revision": "47dd6a20f1699ac6e54ece82397ae64fa78493c4",
+      "sha256": "b56626c4e496432073b430720d7672de50e14c70ca1f365efb280c6f4320cbaf"
+    },
+    {
+      "repository": "Nextorch",
+      "path": "examples/transitivity.json",
+      "revision": "d449ab637fc3f89749075714c4d7bd7a2d0bf198",
+      "sha256": "d836ff49e415b8632696746d2d31a81cd084911d2328194597d1597fdaad8857"
+    }
+  ],
+  "checks": {
+    "omega_scalar": true,
+    "implication": true,
+    "quadratic": true,
+    "heldout_predictions": true,
+    "midline": true,
+    "conservation": true,
+    "affine": true,
+    "grammar": true,
+    "manifest": false
+  },
+  "mismatches": [
+    "./README.md",
+    "./assets/app-01.js",
+    "./assets/app-02.js",
+    "./assets/app-07.js",
+    "./assets/app-09.js",
+    "./index.html",
+    "./package.json"
+  ]
+}

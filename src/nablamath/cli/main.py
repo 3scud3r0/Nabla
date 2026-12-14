@@ -249,6 +249,8 @@ def main(argv: list[str] | None = None) -> int:
     living_inspect = living_commands.add_parser("inspect")
     living_inspect.add_argument("pdf", type=Path)
     living_inspect.add_argument("--extract", type=Path)
+    from ..genesis.cli import register, dispatch
+    register(commands)
     args = parser.parse_args(argv)
     def save_json(path,payload):
         path.parent.mkdir(parents=True,exist_ok=True)
@@ -256,6 +258,9 @@ def main(argv: list[str] | None = None) -> int:
             json.dump(payload,output,ensure_ascii=False,sort_keys=True)
             output.write('\n')
     try:
+        if args.command == "genesis":
+            print(json.dumps(dispatch(args), ensure_ascii=False))
+            return 0
         if args.command == "capabilities":
             from ..core.capabilities import ScientificCapabilities
             manifest = ScientificCapabilities.load(args.manifest)
