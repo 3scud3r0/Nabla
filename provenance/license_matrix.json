@@ -1,0 +1,271 @@
+{
+  "Alem-do-Voto": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "AlphaGeometry-Engine-Clone": {
+    "github": null,
+    "notCopied": true,
+    "files": [
+      "vendor/alphageometry2_symbolic/LICENSE"
+    ]
+  },
+  "Ciencia-da-Computacao-do-0": {
+    "github": null,
+    "notCopied": true,
+    "files": [
+      "vendor/algorithms-explanation/LICENSE.txt",
+      "vendor/coding-interview-university/LICENSE.txt",
+      "vendor/community/DoctorWkt__acwj/LICENSE",
+      "vendor/community/EmilHernvall__dnsguide/LICENSE",
+      "vendor/community/Fewbytes__rubber-docker/LICENSE",
+      "vendor/community/SavjeeTutorials__SavjeeCoin/LICENSE",
+      "vendor/community/TanayK07__networking-from-scratch/LICENSE",
+      "vendor/community/antoaravinth__lets-build-express/LICENSE.md",
+      "vendor/community/buildthingsuseful__build-your-own-kafka/LICENSE",
+      "vendor/community/cfenollosa__os-tutorial/LICENSE",
+      "vendor/community/cheery__json-algorithm/LICENSE.md",
+      "vendor/community/conradoqg__naivecoin/LICENSE",
+      "vendor/community/dwyl__javascript-todo-list-tutorial/LICENSE",
+      "vendor/community/g-plane__tiny-package-manager/LICENSE",
+      "vendor/community/hazbo__the-super-tiny-compiler/LICENSE",
+      "vendor/community/jamesroutley__write-a-hash-table/LICENSE.md",
+      "vendor/community/jamiebuilds__the-super-tiny-compiler/LICENSE",
+      "vendor/community/kevmo314__codec-from-scratch/LICENSE",
+      "vendor/community/keyanzhang__the-super-tiny-interpreter/LICENSE",
+      "vendor/community/kezhenxu94__cache-lite/LICENSE",
+      "vendor/community/leandromoreira__cdn-up-and-running/LICENSE",
+      "vendor/community/lotabout__write-a-C-interpreter/LICENSE",
+      "vendor/community/p8952__bocker/LICENSE",
+      "vendor/community/peiyuanix__build-your-own-zerotier/LICENSE.txt",
+      "vendor/community/roiamiel1__Build-Deep-Learning-From-Scratch/LICENSE",
+      "vendor/community/ronami__minipack/LICENSE",
+      "vendor/community/s-matyukevich__raspberry-pi-os/LICENSE",
+      "vendor/community/ssloy__tinyraycaster/LICENSE.txt",
+      "vendor/community/tonybaloney__mocker/LICENSE",
+      "vendor/community/trekhleb__javascript-algorithms/LICENSE",
+      "vendor/community/xames3__slowtorch/LICENSE",
+      "vendor/community/yukimotopress__programming-blockchains-step-by-step/LICENSE.md",
+      "vendor/computer-science-from-scratch/Chip8/Tests/chip8-test-rom-2/LICENSE",
+      "vendor/computer-science-from-scratch/Chip8/Tests/chip8-test-rom/LICENSE",
+      "vendor/computer-science-from-scratch/KNN/datasets/digits/license.txt",
+      "vendor/computer-science-from-scratch/KNN/datasets/fish/license.txt",
+      "vendor/computer-science-from-scratch/LICENSE",
+      "vendor/project-based-learning/LICENSE.md",
+      "vendor/thealgorithms-python/LICENSE.md"
+    ]
+  },
+  "civ-inkline-town": {
+    "github": "Apache-2.0",
+    "notCopied": true,
+    "files": [
+      "LICENSE",
+      "NOTICE"
+    ]
+  },
+  "Classificacao-Pneumonia-Viral-e-Bacteriana-XRay-CNN": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "CNGE": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Evoloop": {
+    "github": null,
+    "notCopied": true,
+    "files": [
+      "third_party/gepa/LICENSE",
+      "third_party/raven_gates/LICENSE",
+      "third_party/rrsi_core/LICENSE"
+    ]
+  },
+  "Flight-Simulator": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "Machine-Learning-Algorithms-and-Techniques": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Markov-Procedural": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE",
+      "markovjunior/assets/LICENSE",
+      "original/LICENSE"
+    ]
+  },
+  "MLib": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "my-skills": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Nabla": {
+    "github": "NOASSERTION",
+    "notCopied": true,
+    "files": [
+      "LICENSE",
+      "plugins/vscode_nabla/LICENSE",
+      "src/nablamath/dataset/licenses.py"
+    ]
+  },
+  "Nabla-Engine": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Nabla-Render": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Nabla1": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "NablaClaw": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "NablaMath": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "NablaTester": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Neural-Improvement": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "Neural-Lab": {
+    "github": null,
+    "notCopied": true,
+    "files": [
+      "ouroboros-engine/third_party/ncps/LICENSE",
+      "ouroboros-engine/third_party/neat-python/LICENSE",
+      "ouroboros-engine/third_party/pettingzoo/LICENSE"
+    ]
+  },
+  "Neuralis": {
+    "github": null,
+    "notCopied": true,
+    "files": [
+      "packages/axislab/LICENSE"
+    ]
+  },
+  "NeuralMathSite": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Neuron": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "NeuroOS": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "Nextorch": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Nova": {
+    "github": "AGPL-3.0",
+    "notCopied": true,
+    "files": [
+      "LICENSE",
+      "legacy/LICENSE",
+      "legacy/crates/nova-python/LICENSE",
+      "legacy/third_party/upstream/conway-Bridiro/LICENSE",
+      "legacy/third_party/upstream/conway-RandomGamingDev/LICENSE",
+      "legacy/third_party/upstream/conway-VladimirTechMan/LICENSE",
+      "legacy/third_party/upstream/conway-WebGOL/LICENSE",
+      "legacy/third_party/upstream/par-particle-life/LICENSE",
+      "legacy/third_party/upstream/particle-life/LICENSE",
+      "legacy/third_party/upstream/primordial-dish/LICENSE",
+      "legacy/third_party/upstream/realethersim/LICENSE"
+    ]
+  },
+  "Observatorio-Astrologico": {
+    "github": "AGPL-3.0",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "Omega": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Omega-OS": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Procedural": {
+    "github": "MIT",
+    "notCopied": true,
+    "files": [
+      "LICENSE"
+    ]
+  },
+  "Proteus": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "PyroWorks": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Snowy": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  },
+  "Trabalho-UNINTER-Portfolio": {
+    "github": null,
+    "notCopied": true,
+    "files": []
+  }
+}

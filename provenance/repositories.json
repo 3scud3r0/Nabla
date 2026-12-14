@@ -1,0 +1,786 @@
+[
+  {
+    "name": "Alem-do-Voto",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Alem-do-Voto",
+    "default_branch": "main",
+    "revision": "6cbe07416c9eb47f8facf9852bfaafd62e3be653",
+    "refs": [
+      "refs/heads/codex/clarify-project-goals-and-desires 9c9cd43d377c41cb3df941d8f5b85507faa423c2",
+      "refs/heads/main 6cbe07416c9eb47f8facf9852bfaafd62e3be653"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-01T12:12:21Z",
+    "files": 68,
+    "commits": 41,
+    "deletion_commits": [
+      "3e5820d89c8fe01d3efc3bc55f353419353ae6c4"
+    ],
+    "release_ids": []
+  },
+  {
+    "name": "AlphaGeometry-Engine-Clone",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/AlphaGeometry-Engine-Clone",
+    "default_branch": "main",
+    "revision": "88e10d9b6923e425f2c91b97f39447e760c35915",
+    "refs": [
+      "refs/heads/feat/modular-seven-phase-engine-20261016 59458e5854f885484076a8eb841dcadfc8a8c7de",
+      "refs/heads/fix/certified-geometry-soundness-20261016 d7e3808e1ce62552ddfc9f4276201134612a88fa",
+      "refs/heads/main 88e10d9b6923e425f2c91b97f39447e760c35915"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-16T13:59:20Z",
+    "files": 148,
+    "commits": 31,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Ciencia-da-Computacao-do-0",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Ciencia-da-Computacao-do-0",
+    "default_branch": "main",
+    "revision": "1ef5263939328bac0b979bc66978d0b0e62adce3",
+    "refs": [
+      "refs/heads/feat/recursao-interativa 52ab4f443a229b6d9b5ae8146833946db5fc285d",
+      "refs/heads/feat/site-aulas-integradas 3c8c3a7c26c38f6cb0601ebc177bea76279788bc",
+      "refs/heads/main 1ef5263939328bac0b979bc66978d0b0e62adce3"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-09-27T14:42:33Z",
+    "files": 17581,
+    "commits": 40,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "civ-inkline-town",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/civ-inkline-town",
+    "default_branch": "main",
+    "revision": "73b135ccceeec449ae7774de6f278ccf1338a528",
+    "refs": [
+      "refs/heads/civ-genesis-v7 2277e2390cebb3a635138ac6bd34df122b5c4ddc",
+      "refs/heads/feat/civ-genesis-v7 2bf2aa14d8cfa31843ff280856bffe2095286f8f",
+      "refs/heads/feat/civilizacao-v6 f543ab6eb7c7ff3cd79442d37d417835bdbab0c8",
+      "refs/heads/main 73b135ccceeec449ae7774de6f278ccf1338a528"
+    ],
+    "archived": false,
+    "fork": true,
+    "created": "2026-11-30T17:35:49Z",
+    "files": 456,
+    "commits": 245,
+    "deletion_commits": [
+      "e2e1bee9607281af00378a9a03f6d01c0d2abd50",
+      "5a1884e42d6c02c0bc9f15ce6a104272fc673e89",
+      "cbf09a33c7155701734249cf8372aa05aafd91ef",
+      "ca624bc5f73fdd45b4cc301a7c0448b8987b0ef9",
+      "ddf05a94293947c3c893d5c42881593e539441c1",
+      "f8f836a3fa8887ba6d0c65dede2b5fc7df6b49c3",
+      "e7625fc286e4500320e40e1345ced51696a4b2b1",
+      "2999905a810203d181692b3800feee4219022669"
+    ],
+    "release_ids": []
+  },
+  {
+    "name": "Classificacao-Pneumonia-Viral-e-Bacteriana-XRay-CNN",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Classificacao-Pneumonia-Viral-e-Bacteriana-XRay-CNN",
+    "default_branch": "main",
+    "revision": "21596b15b8e018aed1612bf597f0622908c8c35d",
+    "refs": [
+      "refs/heads/main 21596b15b8e018aed1612bf597f0622908c8c35d"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-01-10T22:53:56Z",
+    "files": 8,
+    "commits": 5,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "CNGE",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/CNGE",
+    "default_branch": "main",
+    "revision": "948241186b0f56e888d7989d584082dbe46a7561",
+    "refs": [
+      "refs/heads/feat/cnge-engine 1beee8878d55df5039a7dcf3ef65b6ebd12d495c",
+      "refs/heads/feat/cnge-v2 421cddcdf93d601ab6da4aed86bb16a7be7a1883",
+      "refs/heads/main 948241186b0f56e888d7989d584082dbe46a7561"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-11-09T14:16:00Z",
+    "files": 85,
+    "commits": 6,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Evoloop",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Evoloop",
+    "default_branch": "main",
+    "revision": "4002ce0fcb2a0a2543f7480130972b060f06370a",
+    "refs": [
+      "refs/heads/codex/avaliar-viabilidade-de-treinar-transformer-com-gpu-4060 5378236a3b2057dcf4a1d1d524acaca974c129f5",
+      "refs/heads/main 4002ce0fcb2a0a2543f7480130972b060f06370a"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-01T19:29:43Z",
+    "files": 193,
+    "commits": 4,
+    "deletion_commits": [
+      "5378236a3b2057dcf4a1d1d524acaca974c129f5"
+    ],
+    "release_ids": []
+  },
+  {
+    "name": "Flight-Simulator",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Flight-Simulator",
+    "default_branch": "main",
+    "revision": "6dad09616a8cf06d19d5c875f6fc7e9d20e51ae2",
+    "refs": [
+      "refs/heads/engine/180-algorithms 8a170ee076b1f1110157215b70a1e916a0795da3",
+      "refs/heads/feat/aetheria-cinematic-world 12e50942fd85c13c1f43929df2cc241e50b2eea7",
+      "refs/heads/feat/aetheria-compact-airfields b72309857908df096b4768ddf1625cd722ff8f5c",
+      "refs/heads/feat/aetheria-megamap e580134d454b304c1f8b46813a397bf6e9b3631e",
+      "refs/heads/feat/aurora-islands 95cca55a5a20ba13e38b413271a31f5bbdf9831c",
+      "refs/heads/feat/cc0-world-assets d3fac42a855631e383be6334764eeb469e9487b5",
+      "refs/heads/fix/aetheria-startup-and-ui fd495719ecb9a9f0460c2443a4f5a8ff1e6d409c",
+      "refs/heads/fix/aurora-selection-race 8fc5882738e85df2e363a89b7e883ba5061bed5a",
+      "refs/heads/main 6dad09616a8cf06d19d5c875f6fc7e9d20e51ae2"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-09-22T12:13:40Z",
+    "files": 62,
+    "commits": 245,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab",
+    "default_branch": "main",
+    "revision": "d412d8a5c3b7bb54b03e824611b232ebf905a924",
+    "refs": [
+      "refs/heads/main d412d8a5c3b7bb54b03e824611b232ebf905a924"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-09-29T19:52:07Z",
+    "files": 30,
+    "commits": 7,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Machine-Learning-Algorithms-and-Techniques",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Machine-Learning-Algorithms-and-Techniques",
+    "default_branch": "main",
+    "revision": "19f6e920823e34ac70876fee58d482c00ed58d34",
+    "refs": [
+      "refs/heads/main 19f6e920823e34ac70876fee58d482c00ed58d34"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2025-05-21T15:09:43Z",
+    "files": 60,
+    "commits": 1,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Markov-Procedural",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Markov-Procedural",
+    "default_branch": "main",
+    "revision": "b91f26d3eb13f585c7eed47873467684f8e01971",
+    "refs": [
+      "refs/heads/main b91f26d3eb13f585c7eed47873467684f8e01971",
+      "refs/tags/v1.0.0 af4524c3f88faa773670338297f45f5cc5468147"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-08T16:34:07Z",
+    "files": 2696,
+    "commits": 9,
+    "deletion_commits": [],
+    "release_ids": [
+      "407134986"
+    ]
+  },
+  {
+    "name": "MLib",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/MLib",
+    "default_branch": "main",
+    "revision": "4546711f82f91b3705a7a7a46707956462aaa332",
+    "refs": [
+      "refs/heads/feat/leanml-formal-foundations 509ceeac2a451bf8e5dfe22120a7ac9f78bd2ca9",
+      "refs/heads/feat/mlib-kernel-nabla-integration-0-2 43654d8d17907558b9a3254769429b2db254f704",
+      "refs/heads/feat/mlib-kernel-rust-0-1 a0174baacaca7c70d9639c3c78a6a71b8d758b06",
+      "refs/heads/main 4546711f82f91b3705a7a7a46707956462aaa332"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-11-09T19:22:07Z",
+    "files": 74,
+    "commits": 24,
+    "deletion_commits": [
+      "edb103a43f09fdfffbde375c957cedaa50d12d06"
+    ],
+    "release_ids": []
+  },
+  {
+    "name": "my-skills",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/my-skills",
+    "default_branch": "main",
+    "revision": "fb267c1a39bccb5ce6d02e26b1f129af0cd946fd",
+    "refs": [
+      "refs/heads/main fb267c1a39bccb5ce6d02e26b1f129af0cd946fd"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-09-28T11:41:57Z",
+    "files": 27,
+    "commits": 30,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Nabla",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Nabla",
+    "default_branch": "main",
+    "revision": "653b0bc26aee57aa84f2e5773a73efc6188ae6c7",
+    "refs": [
+      "refs/remotes/origin/HEAD 653b0bc26aee57aa84f2e5773a73efc6188ae6c7",
+      "refs/remotes/origin/artifacts/nabla-1.0.0-personal f08cf7d579401f94591378fef12e7539f6471640",
+      "refs/remotes/origin/codex/aprimorar-nablamath-para-revolucao-cientifica 4555985b9227431b224b6fc42cece820680ecaaf",
+      "refs/remotes/origin/codex/aprimorar-nablamath-para-revolucao-cientifica-j7szp9 4a78276b6eed8180ad50974dcc3223c104e37835",
+      "refs/remotes/origin/codex/aprimorar-nablamath-para-revolucao-cientifica-kp3kpz b6e461fd95ae14ee43c401a720b08cd291be2f44",
+      "refs/remotes/origin/codex/aprimorar-nablamath-para-revolucao-cientifica-wut28h 3f3c918ece05d0dc746c001f62f3e4830c85fe50",
+      "refs/remotes/origin/codex/declarative-proof-core fa99ad93c39ca280c29d5438445c4e3063aadd6e",
+      "refs/remotes/origin/codex/propor-melhorias-para-visualizacoes-avancadas 11ef0acc42461a7d85cfac965a331d431adb6e72",
+      "refs/remotes/origin/docs/global-research-roadmap 8e0ff0066495a77d60ddfb7f57a3ff04ba929f18",
+      "refs/remotes/origin/docs/nabla-vision-2026-2056 08485fa3b8735b1ffc094349f28300d3a5ebd924",
+      "refs/remotes/origin/feat/advanced-exact-mathematics-integrated ffdb8524980c144faa3d44776a94d1c969c97b6d",
+      "refs/remotes/origin/feat/advanced-procedural-math-nlg 999401eac2f767a385505935989c7e929ea1e92f",
+      "refs/remotes/origin/feat/bounded-research-calibration a3643f63937fc5358b493a93f71e64f68470979d",
+      "refs/remotes/origin/feat/certified-math-source-bundles 89344fa8c36c9ab138fee1b9435fed2c766be550",
+      "refs/remotes/origin/feat/evidence-data-coordination f0209947c66e163fb9c2bcb50b095ed10e6e13fb",
+      "refs/remotes/origin/feat/exact-math-laboratory-and-doc-layout 72f9dfc26a4cf59389597afb49b49f82092387b1",
+      "refs/remotes/origin/feat/frontier-foundry-v3-20261017 0801a84dca22d76771a2087663bfa60e014148ca",
+      "refs/remotes/origin/feat/frontier-synthesis-20261017 8d5f66e6e0075e00ce281dc19a96826e2232f01b",
+      "refs/remotes/origin/feat/local-research-core c80f82835d0b74c7de6b06d63212ea67a664774f",
+      "refs/remotes/origin/feat/mathematical-expansion 7da477f9163b0f94cc53f73e2e777f88d95d93c7",
+      "refs/remotes/origin/feat/nabla-v1-final 487f9dd3e5786464b968dd2614b75385e3db70f7",
+      "refs/remotes/origin/feat/natural-language-trajectory-translator 8275526aa18d9b2e92d142b7bad3fb8f3ddb8713",
+      "refs/remotes/origin/feat/omni-engine-cuda 5e5f40a979ac8adbf5f59f248a14d3d561c97ddb",
+      "refs/remotes/origin/feat/procedural-math-trajectories-20261017 5d96386af796900608c052ca95b4561b046da17a",
+      "refs/remotes/origin/feat/production-layers d461c7bf25412e4b5491b8121cea8b9f600f6efb",
+      "refs/remotes/origin/feat/roadmap-executable-complete a69a116728079cff36f0be4e4854e77bc3090e25",
+      "refs/remotes/origin/feat/scientific-artifact-contracts 46130eb10ebd332be4f10db81de9bbcb3ff6bc0c",
+      "refs/remotes/origin/feat/scientific-ecosystem f8cea700335681854e2120660ba9c2ce126078a5",
+      "refs/remotes/origin/feat/scientific-maturity-profiles a3370f897dc34d37033a6d4392d4e5254bb7397e",
+      "refs/remotes/origin/feat/scientific-phases-1-4-layout f11745f4114e1f0c7d9ba3a9399fa61ae1005fe5",
+      "refs/remotes/origin/feat/scientific-phases-5-8 d890f5e5bd1918b3613f70ca7a84f4a96d680c87",
+      "refs/remotes/origin/feat/scientific-phases-9-12 f704f01ee69dbcc66805c480cb25c935919e5d2b",
+      "refs/remotes/origin/feat/vision1-complete ecb0f9c1f18b82ab8481c35a9ba8b7c05d171de2",
+      "refs/remotes/origin/fix/integrated-validation-assurance-20261017 4b54d9fc1f9c616160d281c89b148f9d0f555cf2",
+      "refs/remotes/origin/fix/release-stabilization 52b5d908f7ccab8766ead10f1cf6ceb6783e4133",
+      "refs/remotes/origin/hardening/integrated-validation-gates c87e45ea613867b889a8e179dfc1450a6c55f6d6",
+      "refs/remotes/origin/main 653b0bc26aee57aa84f2e5773a73efc6188ae6c7",
+      "refs/tags/v0.1.0-alpha.1 6167bf572d727f27519924a0c287e83290feaab9",
+      "refs/tags/v0.1.0-alpha.65 1c04d4ba855b1181389a2bffbd577914f4ec4fc1",
+      "refs/tags/v0.1.0-alpha.73 6257d76455e977a1ac1fb73be07928cfe6a22716",
+      "refs/tags/v0.1.0-alpha.78 b2231acc7c622745155253c3f2e5ef9ae3c91330"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-09-23T19:26:52Z",
+    "files": 1781,
+    "commits": 330,
+    "deletion_commits": [
+      "f11745f4114e1f0c7d9ba3a9399fa61ae1005fe5",
+      "6167bf572d727f27519924a0c287e83290feaab9",
+      "586bf380b04cb903738ca7378d53aa29878a92d8"
+    ],
+    "release_ids": [
+      "413890388",
+      "413683192",
+      "413283796",
+      "395971034"
+    ]
+  },
+  {
+    "name": "Nabla-Engine",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Nabla-Engine",
+    "default_branch": "main",
+    "revision": "6dced5265840a500433cd8e98bc9b110749f5bd0",
+    "refs": [
+      "refs/heads/codex/implement-procedural-texture-generation 783097e94026a91fbe9e888ad2c1d1ea72117956",
+      "refs/heads/main 6dced5265840a500433cd8e98bc9b110749f5bd0"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-04-18T11:27:49Z",
+    "files": 82,
+    "commits": 4,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Nabla-Render",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Nabla-Render",
+    "default_branch": "main",
+    "revision": "de372c2bd3294b65b04395e4efff75cf68c74e3b",
+    "refs": [
+      "refs/heads/main de372c2bd3294b65b04395e4efff75cf68c74e3b"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-07-21T17:05:36Z",
+    "files": 34,
+    "commits": 13,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Nabla1",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Nabla1",
+    "default_branch": "main",
+    "revision": "cf0f7683969112ea2dcaa1d1bf750db04b9a8f29",
+    "refs": [
+      "refs/heads/main cf0f7683969112ea2dcaa1d1bf750db04b9a8f29"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-12-14T14:34:44Z",
+    "files": 1,
+    "commits": 1,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "NablaClaw",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/NablaClaw",
+    "default_branch": "main",
+    "revision": "e8bdb08a0fed4fa4380907dd61f682904a37f348",
+    "refs": [
+      "refs/heads/codex/create-advanced-python-project-based-on-openclaw 5f8ba65a9535ddede34a062646c64426bff9aed6",
+      "refs/heads/codex/create-advanced-python-project-based-on-openclaw-ik60l4 e35fa7404719d365a38ee18d4b2fbe3c221a92b4",
+      "refs/heads/main e8bdb08a0fed4fa4380907dd61f682904a37f348"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-04-15T15:29:16Z",
+    "files": 50,
+    "commits": 6,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "NablaMath",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/NablaMath",
+    "default_branch": "main",
+    "revision": "90cc20804019640c427e2817ee4934ba2d52f6be",
+    "refs": [
+      "refs/heads/codex/refactor-python-file-into-library-structure 7837ae6291e800ec72ec008abc1fcf91af997052",
+      "refs/heads/main 90cc20804019640c427e2817ee4934ba2d52f6be"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-04-28T13:41:51Z",
+    "files": 31,
+    "commits": 4,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "NablaTester",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/NablaTester",
+    "default_branch": "main",
+    "revision": "67c4840fe7ec0f5f323a511eff81d6f6d5e51025",
+    "refs": [
+      "refs/heads/codex/design-advanced-bug-testing-program e1d48d93411377d0c8273e38bf2eb032a6970d66",
+      "refs/heads/codex/design-advanced-bug-testing-program-37l3zt 22eacfce5e22931e497b2783371f384fe1846b4b",
+      "refs/heads/codex/design-advanced-bug-testing-program-4fbxrh 960e8594194b3db6ea567f523cf942e15009d1c5",
+      "refs/heads/main 67c4840fe7ec0f5f323a511eff81d6f6d5e51025"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-04-15T15:52:22Z",
+    "files": 41,
+    "commits": 9,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Neural-Improvement",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Neural-Improvement",
+    "default_branch": "main",
+    "revision": "61665bf8fcb411f22d6c3336435ef0d0a0b435f8",
+    "refs": [
+      "refs/heads/feat/general-function-ast-synthesis c5eb22a347c09de50c6ff4f05c1515d0c3be9e8f",
+      "refs/heads/feat/neuroos-crossjail-autonomous 60cd67e142c8e694805cf9b6781f5cea561cda73",
+      "refs/heads/feat/typed-synthesis-vector-vm 2b43f36d18d09c528b6bd4539393d349bacf5906",
+      "refs/heads/main 61665bf8fcb411f22d6c3336435ef0d0a0b435f8"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-18T14:29:02Z",
+    "files": 149,
+    "commits": 13,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Neural-Lab",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Neural-Lab",
+    "default_branch": "main",
+    "revision": "2d06f4c9dbf5bcce50862f9d90e38a6093e59142",
+    "refs": [
+      "refs/heads/codex/ouroboros-engine-delivery 0760e4421a0a3c35d05eb6e9a34a585a991851fd",
+      "refs/heads/codex/ouroboros-v3-sixteen-modules 49ca828c5a601975bc85062998139fe40e482062",
+      "refs/heads/main 2d06f4c9dbf5bcce50862f9d90e38a6093e59142"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-19T13:06:30Z",
+    "files": 637,
+    "commits": 7,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Neuralis",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Neuralis",
+    "default_branch": "main",
+    "revision": "06d48593c3813b959f578a5e2a2d7f2cdd34da2d",
+    "refs": [
+      "refs/heads/main 06d48593c3813b959f578a5e2a2d7f2cdd34da2d"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-09T10:57:59Z",
+    "files": 493,
+    "commits": 4,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "NeuralMathSite",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/NeuralMathSite",
+    "default_branch": "main",
+    "revision": "9897b0b6bf267ac5ef760ccd40e179be8ddbd59e",
+    "refs": [
+      "refs/heads/ci/github-pages dc009ba27179400421dc73b742747cb2cfb00ae8",
+      "refs/heads/feat/active-reading 4fd47a7cd7f874b3f8651e01bee2138b6c9b2b65",
+      "refs/heads/feat/digit-research 29a1b7e64e03af05fe06668a8720ef7170c12784",
+      "refs/heads/feat/guided-learning 218ed9c24ffce6463f7ba2d91c3f2a3d91ac558f",
+      "refs/heads/feat/interactive-academy 2ce09a943bbe8668e5e8f17c710107cf6ca11d56",
+      "refs/heads/feat/knowledge-foundations b8e0056fde946c93c18806642d69661dadd891cf",
+      "refs/heads/feat/neuralmath-course 97e5319ffff8d4e306857d178caedaa52d5c27ee",
+      "refs/heads/feat/python-vector-workshop 312073bd27f64b5ef189d3745dd07c543f3ef61e",
+      "refs/heads/main 9897b0b6bf267ac5ef760ccd40e179be8ddbd59e"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-12-11T13:15:59Z",
+    "files": 136,
+    "commits": 22,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Neuron",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Neuron",
+    "default_branch": "main",
+    "revision": "49cceae9928e65a4f78adfdba328870f3cd6cacf",
+    "refs": [
+      "refs/heads/codex/neuron-rust-native 080899f21ba8ff5c14a558937b7b8ffee10bca9e",
+      "refs/heads/codex/neuron9-omni-adaptive 7fc55e2c33724c29e0aa76d0ecdb93aae520a9ff",
+      "refs/heads/main 49cceae9928e65a4f78adfdba328870f3cd6cacf"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-20T13:33:39Z",
+    "files": 3,
+    "commits": 6,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "NeuroOS",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/NeuroOS",
+    "default_branch": "main",
+    "revision": "2a3b46b2cdb1de377b013458173ae0b3d64b3590",
+    "refs": [
+      "refs/heads/main 2a3b46b2cdb1de377b013458173ae0b3d64b3590"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-04-10T14:53:58Z",
+    "files": 3,
+    "commits": 6,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Nextorch",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Nextorch",
+    "default_branch": "main",
+    "revision": "d449ab637fc3f89749075714c4d7bd7a2d0bf198",
+    "refs": [
+      "refs/heads/feat/nextorch-research-framework feef26ad32a3f8680ba620b17e0b5184e3393d5d",
+      "refs/heads/main d449ab637fc3f89749075714c4d7bd7a2d0bf198"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-23T13:13:10Z",
+    "files": 66,
+    "commits": 4,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Nova",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Nova",
+    "default_branch": "main",
+    "revision": "e2ec1001dc4cd82752581985c353dae092b4c3fc",
+    "refs": [
+      "refs/heads/codex/nova-adaptive-energy dda544d1c7f3050917449dbba81f4add9ad356cf",
+      "refs/heads/codex/nova-biocosm 8b2be638cfc03aff6ae79081815505e744bae252",
+      "refs/heads/codex/nova-chromatic 325860b856955820a64d500d3e59896642ba9dc2",
+      "refs/heads/codex/nova-cortex-interpretability 1b5b292c97c358aa49334237b0de719c1f5d0751",
+      "refs/heads/codex/nova-evolution-cognition d0516b4497198b9edbe592fe49f990304aa24d9d",
+      "refs/heads/codex/nova-planetary fad9517c6bd056bab6bf3db38fb88f0e7484cc67",
+      "refs/heads/codex/nova-research-platform 4af21d1f213eacfabd549d1de48882324806049a",
+      "refs/heads/codex/nova-unified-native bf8088b6b06b91c53cb02d2c1c55e0bce28f9d98",
+      "refs/heads/codex/nova-upstream-fusion dfd8fddc4b45ff191da14151e65b69e771705ab9",
+      "refs/heads/feat/sandbox-science-web-replacement 857a201cf8b76515451b036e25c7c76df91340e4",
+      "refs/heads/fix/0-7-replay-gpu-wrap-ci f499b3d9dab51b2e3d8588ac0517c240a36c8232",
+      "refs/heads/fix/0-7-rle-import-roundtrip bdf791eef9343a643df31c1bc72edc325c906ef3",
+      "refs/heads/fix/pages-favicon-repeat-refs 9afa1face1e55d47a1599578368f1075ea3927c9",
+      "refs/heads/fix/pages-nav-canonical-assets a094f560639f17411f8fec77796c0c25586bc887",
+      "refs/heads/main e2ec1001dc4cd82752581985c353dae092b4c3fc"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-21T16:45:40Z",
+    "files": 912,
+    "commits": 46,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Observatorio-Astrologico",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Observatorio-Astrologico",
+    "default_branch": "main",
+    "revision": "4a32d5f7d697d509bcd855d63fd7fce4548f127c",
+    "refs": [
+      "refs/heads/codex/identificar-melhorias-para-site-de-mapas 83e9d7f1744b886d0169e85db25ac8591a0020af",
+      "refs/heads/codex/observatorio-release-ux 041c9f5097afc5e90325dda420020fe28992df71",
+      "refs/heads/main 4a32d5f7d697d509bcd855d63fd7fce4548f127c"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-09-18T14:37:33Z",
+    "files": 128,
+    "commits": 318,
+    "deletion_commits": [
+      "2814b9630581eeb6f7fc037d335855ef50f56a7a"
+    ],
+    "release_ids": []
+  },
+  {
+    "name": "Omega",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Omega",
+    "default_branch": "main",
+    "revision": "47dd6a20f1699ac6e54ece82397ae64fa78493c4",
+    "refs": [
+      "refs/heads/codex/checked-synthesis-workflow 2e1d5d8d4d2e7b76539b374eaa57d01f83bb04d0",
+      "refs/heads/codex/fix-validation-failures 7a4bc6fbf826b9a60373bce0019c6629235cc0dd",
+      "refs/heads/codex/om018-and-validation-sources 78c0ec598600c0326b3d25b6cbefac92b5a65077",
+      "refs/heads/codex/omega-3-foundation-om001-010 a6ef2115a403ec57d991e90a9594268139dfd513",
+      "refs/heads/codex/omega-all-source-files 2b6078406903595ee5a4050b9fde5a6d59aca1dc",
+      "refs/heads/codex/omega-module-integration 9f36cceecbe75aee4d9807ff8ec9f4ac9ea90231",
+      "refs/heads/codex/omega-selfhost-native-lean bdbf957bb04f1db6db016747f548c7de904a09a8",
+      "refs/heads/codex/omega-single-file-delivery e03536219e2db080708eb543d4aa1bc698f79994",
+      "refs/heads/feat/bicameral-complete 2446ac9bed38e0e9af5ada28983e4be7913344b9",
+      "refs/heads/feat/certified-rational-workflows 43bf25caf85790b7f82db4aec6187c841bf66966",
+      "refs/heads/feat/certified-transformer-benchmark 50930454809513f157b1f25ee60968717ca208a2",
+      "refs/heads/feat/fundamental-engines 6b4485992345c7790d3caf9fa0fde47b9a6df412",
+      "refs/heads/feat/native-stdlib-and-society aee48962bc92d5f3f6639e837b598237fb0a9114",
+      "refs/heads/feat/neurosymbolic-path-c 74dd3ef9bca843b4b4a0e88756538724e7d1b274",
+      "refs/heads/feat/omega-1.3-open-evolution e778378ead37dd7770cb02b4d1d736f10adaab18",
+      "refs/heads/feat/omega-hyper-core 595a03ee0d008e6eefd88c99e4c510826cb0ecd2",
+      "refs/heads/feat/omega-kernel-amalgamation 08a8be2743b367bc1c39a2c3c7cfbc4226d1708b",
+      "refs/heads/feat/omega-recursive-amalgamation 43ee1976f46c1fc21abfa9cb5dbb26422f40178a",
+      "refs/heads/feat/pr21-native-consensus 8a7b1a8abf6abee3ef48891681bc1f14dbbc91d0",
+      "refs/heads/feat/semantic-ingest-live-society 2fcc324d527b326b475cfea513dca4a514e07c4a",
+      "refs/heads/feat/sovereign-foundations 45310b13cb169ef48664ffd984576b0667ee4810",
+      "refs/heads/feat/verified-science-library 13111b3b096774f1f17c2f8529da2ada95eb2eaf",
+      "refs/heads/feat/zkvm-formal-silicon ffc970fb9cd4fc5e0005adf0217685a1cc8feb4c",
+      "refs/heads/fix/zkvm-ci-proof-validation 11aecacca4d74ea1e90f705dc299183026320d81",
+      "refs/heads/main 47dd6a20f1699ac6e54ece82397ae64fa78493c4"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-23T19:27:09Z",
+    "files": 1513,
+    "commits": 98,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Omega-OS",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Omega-OS",
+    "default_branch": "main",
+    "revision": "e7b1aaa980013556a2a840fc231aeff258deb85b",
+    "refs": [
+      "refs/heads/feat/omega-bare-metal-kernel c3710454cc6a520f3238e2cc0658e38b4f5ba291",
+      "refs/heads/feat/omega-cortex-paged 71999af3994343e9baf582dc98d9e67fe00eaa56",
+      "refs/heads/feat/omega-industrial-core 33f1c16fcdaf62e4d03b3e649d696276231abc2d",
+      "refs/heads/feat/omega-v2-runtime a7206343f7873dd4f33c4ba161dd3d7db59e640e",
+      "refs/heads/feat/omega-v3-sovereign 7a363a931b9a946ec7640306bff16736dd625e9c",
+      "refs/heads/feat/omega-v4-native-quorum e4a1248d46eccb1a41c084df7ccd3ec3841d48c1",
+      "refs/heads/main e7b1aaa980013556a2a840fc231aeff258deb85b"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-11-05T19:20:28Z",
+    "files": 113,
+    "commits": 15,
+    "deletion_commits": [
+      "a7206343f7873dd4f33c4ba161dd3d7db59e640e"
+    ],
+    "release_ids": []
+  },
+  {
+    "name": "Procedural",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Procedural",
+    "default_branch": "main",
+    "revision": "c80e36023976e199f7721b0d28b8a25ed234c24a",
+    "refs": [
+      "refs/heads/main c80e36023976e199f7721b0d28b8a25ed234c24a",
+      "refs/tags/v0.1.0 c80e36023976e199f7721b0d28b8a25ed234c24a"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-08T19:14:31Z",
+    "files": 56,
+    "commits": 2,
+    "deletion_commits": [],
+    "release_ids": [
+      "407205912"
+    ]
+  },
+  {
+    "name": "Proteus",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Proteus",
+    "default_branch": "main",
+    "revision": "f87a8f788c828023d0798cd90e08f4144d420ace",
+    "refs": [
+      "refs/heads/main f87a8f788c828023d0798cd90e08f4144d420ace"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-09T19:30:47Z",
+    "files": 174,
+    "commits": 2,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "PyroWorks",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/PyroWorks",
+    "default_branch": "main",
+    "revision": "720a63ba5db55b7e352529c6c1ab0b8f016e9ba1",
+    "refs": [
+      "refs/heads/codex/desenvolver-simulador-de-fogos-de-artificio 4e60d0906d4bad5013ad983c167e8c29c55f17dd",
+      "refs/heads/codex/desenvolver-simulador-de-fogos-de-artificio-fijuo5 c6453f398f998e70c31e0f6ed0747574c2b0fd9c",
+      "refs/heads/feat/three-hdr-pyro-engine 5c4669323752a3ef9628eb4e895dd4be8532ba37",
+      "refs/heads/main 720a63ba5db55b7e352529c6c1ab0b8f016e9ba1"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-02T00:55:28Z",
+    "files": 19,
+    "commits": 15,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Snowy",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Snowy",
+    "default_branch": "main",
+    "revision": "990fe886eadf6bca774973fb239c9e0381ba4446",
+    "refs": [
+      "refs/heads/codex/definir-visao-e-pilares-do-jogo-snowy dc02a21a98047a2d57165d668f6c074d75131e8c",
+      "refs/heads/codex/definir-visao-e-pilares-do-jogo-snowy-g8ls20 3b876bcfa6b9743cb7a4970786218b9498709b1a",
+      "refs/heads/feat/threejs-alpine-rebuild 2b7e4d094c2c8b272987277553a095e459c6515f",
+      "refs/heads/main 990fe886eadf6bca774973fb239c9e0381ba4446",
+      "refs/heads/three-rebuild-steep-target cbe308d4bdf158d9d6ee1d49e90e7e029f418ccf"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2026-10-02T00:54:38Z",
+    "files": 33,
+    "commits": 110,
+    "deletion_commits": [],
+    "release_ids": []
+  },
+  {
+    "name": "Trabalho-UNINTER-Portfolio",
+    "visibility": "public",
+    "url": "https://github.com/3scud3r0/Trabalho-UNINTER-Portfolio",
+    "default_branch": "main",
+    "revision": "59fc2e5dae0246df8072f7e39bd2bc29ac988345",
+    "refs": [
+      "refs/heads/main 59fc2e5dae0246df8072f7e39bd2bc29ac988345"
+    ],
+    "archived": false,
+    "fork": false,
+    "created": "2025-05-15T18:28:02Z",
+    "files": 32,
+    "commits": 1,
+    "deletion_commits": [],
+    "release_ids": []
+  }
+]
