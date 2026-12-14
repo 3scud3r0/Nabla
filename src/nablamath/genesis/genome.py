@@ -1,12 +1,12 @@
 """Versioned linear genomes for dimensionless exact rational polynomials."""
 
-from fractions import Fraction
 import re
+from fractions import Fraction
 
 from ..calc.catalog import catalog
 from ..calc.session import CalculationSession
-from ..compiler.ir import lower_expr
 from ..compiler.backends import compile_python
+from ..compiler.ir import lower_expr
 from ..core.semantic_ir import fingerprint
 from ..expression import parse_expr
 from ..math.polynomials.univariate import Polynomial
@@ -63,28 +63,28 @@ def procedural(document):
 def atoms():
     operations = {o["name"]: o for o in catalog()["operations"]}
     return [
-        dict(
-            identity=name,
-            semantic_version="1.0.0",
-            implementation_reference="nablamath.calc.session.CalculationSession.execute",
-            input_schema="Q",
-            output_schema="Q",
-            mathematical_domain="dimensionless polynomials over Q",
-            preconditions="bounded canonical coefficients",
-            postconditions="exact rational value",
-            invariants=["unitless", "no domain holes"],
-            execution_backend="python",
-            resource_contract="1..4 steps, degree <= 4 per step, <= 124 bits per result component",
-            determinism_contract="pure",
-            precision_contract="exact",
-            proof_obligations=["agree with Horner at input"],
-            verification_status="checked at execution",
-            benchmark_results=[],
-            failure_modes=["bounds", "disagreement"],
-            dependency_references=[operations["evaluate"]],
-            provenance="nablamath.math.polynomials.univariate",
-            license="MIT",
-        )
+        {
+            "identity": name,
+            "semantic_version": "1.0.0",
+            "implementation_reference": "nablamath.calc.session.CalculationSession.execute",
+            "input_schema": "Q",
+            "output_schema": "Q",
+            "mathematical_domain": "dimensionless polynomials over Q",
+            "preconditions": "bounded canonical coefficients",
+            "postconditions": "exact rational value",
+            "invariants": ["unitless", "no domain holes"],
+            "execution_backend": "python",
+            "resource_contract": "1..4 steps, degree <= 4 per step, <= 124 bits per result component",
+            "determinism_contract": "pure",
+            "precision_contract": "exact",
+            "proof_obligations": ["agree with Horner at input"],
+            "verification_status": "checked at execution",
+            "benchmark_results": [],
+            "failure_modes": ["bounds", "disagreement"],
+            "dependency_references": [operations["evaluate"]],
+            "provenance": "nablamath.math.polynomials.univariate",
+            "license": "MIT",
+        }
         for name in ("evaluate", "derivative")
     ]
 
@@ -114,7 +114,7 @@ def validate(genome):
 
 
 def compose(*steps):
-    genome = dict(version="genesis/1", steps=list(steps))
+    genome = {"version": "genesis/1", "steps": list(steps)}
     validate(genome)
     return genome
 
@@ -162,6 +162,6 @@ def execute(genome, value):
                 or Fraction(record["result"]["value"]) != y
             ):
                 raise ArithmeticError("IR, Horner or catalog disagreement")
-            trace.append(dict(ir=program.to_data(), receipt=record))
+            trace.append({"ir": program.to_data(), "receipt": record})
             x = y
-    return dict(genome_id=fingerprint(genome), value=str(x), trace=trace)
+    return {"genome_id": fingerprint(genome), "value": str(x), "trace": trace}

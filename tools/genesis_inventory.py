@@ -1,11 +1,11 @@
 """Index pinned public Git objects without importing or checking out upstream code."""
 
 import argparse
-from hashlib import sha256
 import json
-from pathlib import Path
 import re
 import subprocess
+from hashlib import sha256
+from pathlib import Path
 
 
 def git(repo, *args):
@@ -18,12 +18,12 @@ def tree(repo, revision):
             continue
         meta, path = row.split(b"\t", 1)
         mode, kind, oid, size = meta.decode().split()
-        yield dict(
-            path=path.decode(),
-            mode=mode,
-            git=oid,
-            bytes=int(size) if kind == "blob" else None,
-        )
+        yield {
+            "path": path.decode(),
+            "mode": mode,
+            "git": oid,
+            "bytes": int(size) if kind == "blob" else None,
+        }
 
 
 def blobs(repo, entries):
@@ -72,7 +72,7 @@ def inventory(root, pins, out):
                         "benchmark": r"bench|experiment",
                         "dependency": r"(lock|requirements.*txt|pyproject.toml|package.json|Cargo.toml)$",
                     }.items()
-                    if re.search(rx, path, re.I)
+                    if re.search(rx, path, re.IGNORECASE)
                 ]
                 manifest.write(
                     json.dumps(
@@ -104,7 +104,7 @@ def bundle(repo, revision, approved, destination):
             re.search(
                 r"(^|/)(\.|node_modules/|vendor/|target/|dist/|build/)|\.(key|pem)$",
                 path,
-                re.I,
+                re.IGNORECASE,
             )
             or b"\0" in data
             or b"PRIVATE KEY-----" in data
@@ -116,7 +116,7 @@ def bundle(repo, revision, approved, destination):
         sections.append("\n## " + json.dumps(path) + "\n" + data.decode())
     with destination.open("x", encoding="utf8", newline="\n") as stream:
         stream.write(
-            json.dumps(dict(revision=revision, index=entries), indent=2) + "\n"
+            json.dumps({"revision": revision, "index": entries}, indent=2) + "\n"
         )
         stream.writelines(sections)
 

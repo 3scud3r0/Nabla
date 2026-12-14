@@ -3,7 +3,7 @@
 from random import Random
 from statistics import mean, stdev
 
-from ..autodiff.api import value_and_grad, tanh
+from ..autodiff.api import tanh, value_and_grad
 
 TRAIN = tuple(i / 4 for i in range(-4, 5))
 TEST = tuple(i / 8 for i in range(-7, 8, 2))
@@ -50,25 +50,25 @@ def trial(seed, activation):
     checkpoint = learn(initial, 80, loss)
     adapted = learn(checkpoint, 12, lambda *w: loss(*w, shift=0.25))
     replayed = learn(checkpoint, 12, lambda *w: (loss(*w, shift=0.25) + loss(*w)) / 2)
-    return dict(
-        seed=seed,
-        activation=activation,
-        initial=initial,
-        checkpoint=checkpoint,
-        gradient_max_error=error,
-        train=loss(*checkpoint),
-        test=loss(*checkpoint, points=TEST),
-        hidden=[forward(checkpoint, x, activation)[1] for x in TEST],
-        retention=dict(
-            after_task=loss(*adapted),
-            with_replay=loss(*replayed),
-            restored=loss(*checkpoint),
-        ),
-        new_task=dict(
-            after_task=loss(*adapted, shift=0.25),
-            with_replay=loss(*replayed, shift=0.25),
-        ),
-    )
+    return {
+        "seed": seed,
+        "activation": activation,
+        "initial": initial,
+        "checkpoint": checkpoint,
+        "gradient_max_error": error,
+        "train": loss(*checkpoint),
+        "test": loss(*checkpoint, points=TEST),
+        "hidden": [forward(checkpoint, x, activation)[1] for x in TEST],
+        "retention": {
+            "after_task": loss(*adapted),
+            "with_replay": loss(*replayed),
+            "restored": loss(*checkpoint),
+        },
+        "new_task": {
+            "after_task": loss(*adapted, shift=0.25),
+            "with_replay": loss(*replayed, shift=0.25),
+        },
+    }
 
 
 def compare(seed):
@@ -77,14 +77,14 @@ def compare(seed):
     summaries = {}
     for mode in modes:
         scores = [r["test"] for r in runs if r["activation"] == mode]
-        summaries[mode] = dict(mean=mean(scores), sd=stdev(scores))
-    return dict(
-        train=list(TRAIN),
-        test=list(TEST),
-        steps=80,
-        learning_rate=0.1,
-        runs=runs,
-        summaries=summaries,
-        accepted=max(r["gradient_max_error"] for r in runs) < 1e-6
+        summaries[mode] = {"mean": mean(scores), "sd": stdev(scores)}
+    return {
+        "train": list(TRAIN),
+        "test": list(TEST),
+        "steps": 80,
+        "learning_rate": 0.1,
+        "runs": runs,
+        "summaries": summaries,
+        "accepted": max(r["gradient_max_error"] for r in runs) < 1e-6
         and summaries["square"]["mean"] < summaries["linear"]["mean"],
-    )
+    }

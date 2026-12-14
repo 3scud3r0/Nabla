@@ -7,6 +7,7 @@ from ..calc.session import CalculationSession
 from ..compiler.backends import compile_python
 from ..compiler.ir import lower_expr
 from ..expression import parse_expr
+from .bridges import godel
 from .genome import compose, execute, rational
 
 
@@ -34,7 +35,11 @@ def candidates(problem):
         source = f"({a})*x*x+({b})*x+({c})"
         program = lower_expr(parse_expr(source))
         run = compile_python(program)
-        row = dict(source=source, coefficients=[c, b, a], ir_hash=program.content_id)
+        row = {
+            "source": source,
+            "coefficients": [c, b, a],
+            "ir_hash": program.content_id,
+        }
         for x, y in samples:
             actual = run({"x": x})
             if actual != y:
@@ -52,15 +57,16 @@ def synthesize():
     def reference(x):
         return (x + 1) * (x + 2)
 
-    problem = dict(
-        examples=[[x, reference(x)] for x in (-2, 0, 3)], unlabeled_inputs=[-13, 17]
-    )
+    problem = {
+        "examples": [[x, reference(x)] for x in (-2, 0, 3)],
+        "unlabeled_inputs": [-13, 17],
+    }
     lineage = candidates(problem)
     accepted = [r for r in lineage if "ir" in r]
     if len(accepted) != 1:
         raise ArithmeticError("No unique candidate")
     winner = accepted[0]
-    genome = compose(dict(atom="evaluate", coefficients=winner["coefficients"]))
+    genome = compose({"atom": "evaluate", "coefficients": winner["coefficients"]})
     with CalculationSession() as session:
         witness = session.execute(
             "rational_compare", left=winner["source"], right="(x+1)*(x+2)"
@@ -75,11 +81,12 @@ def synthesize():
             for x in challenge
         )
     )
-    return dict(
-        problem=problem,
-        lineage=lineage,
-        genome=genome,
-        witness=witness,
-        challenge_count=len(challenge),
-        accepted=passed,
-    )
+    return {
+        "problem": problem,
+        "lineage": lineage,
+        "genome": genome,
+        "godel": godel(genome),
+        "witness": witness,
+        "challenge_count": len(challenge),
+        "accepted": passed,
+    }

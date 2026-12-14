@@ -1,9 +1,9 @@
 """Generate a standalone calibrated polynomial module from validated genomes."""
 
+import json
+from fractions import Fraction
 from hashlib import sha256
 from pathlib import Path
-from fractions import Fraction
-import json
 
 from ..core.semantic_ir import fingerprint
 from .genome import execute, normal_form
@@ -23,18 +23,20 @@ def specialize(genome):
         if calibrate(x, coefficients) != Fraction(value):
             raise ArithmeticError("Portable result mismatch")
         examples[x] = value
-    return dict(
-        coefficients=coefficients,
-        examples=examples,
-        genome=genome,
-        genome_id=fingerprint(genome),
-    )
+    return {
+        "coefficients": coefficients,
+        "examples": examples,
+        "genome": genome,
+        "genome_id": fingerprint(genome),
+    }
 
 
 def generate(genome, directory):
     spec = specialize(genome)
     # Only trusted fixed code and canonical Fraction strings reach the Python module.
     module = Path(__file__).with_name("portable.py").read_text(encoding="utf8")
+    spec["runtime_sha256"] = sha256(module.encode()).hexdigest()
+    module += f"\nGENOME_ID = {spec['genome_id']!r}\n"
     module += f"\nCOEFFICIENTS = {spec['coefficients']!r}\n\ndef predict(value):\n    return calibrate(value, COEFFICIENTS)\n"
     files = {
         "calibration.py": module,
@@ -56,10 +58,9 @@ from calibration import predict
 
 class TestCalibration(unittest.TestCase):
     def test_vectors(self):
-        for x, y in %r.items():
+        for x, y in {!r}.items():
             self.assertEqual(predict(x), Fraction(y))
-"""
-        % spec["examples"],
+""".format(spec["examples"]),
         "benchmark.py": """from timeit import repeat
 print(repeat("predict('1/2')", setup="from calibration import predict", number=1000, repeat=5))
 """,

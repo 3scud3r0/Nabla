@@ -1,8 +1,8 @@
 """Small periodic Life laboratory with bounded active identification."""
 
 import re
-from random import Random
 from itertools import product
+from random import Random
 
 OFFSETS = tuple(pair for pair in product(range(-1, 2), repeat=2) if pair != (0, 0))
 RULES = {
@@ -77,7 +77,7 @@ def identify(probe):
         if len(choices) == 1:
             break
 
-        def split(pair):
+        def split(pair, choices=choices):
             alive, n = pair
             return [r for r in choices if n in RULES[r][alive]]
 
@@ -88,7 +88,12 @@ def identify(probe):
         result = probe(*pair)
         choices = [r for r in choices if (r in split(pair)) == result]
         trace.append(
-            dict(alive=pair[0], neighbors=pair[1], observed=result, remaining=choices)
+            {
+                "alive": pair[0],
+                "neighbors": pair[1],
+                "observed": result,
+                "remaining": choices,
+            }
         )
     return choices, trace
 
@@ -112,11 +117,11 @@ def simulate(seed):
     for _ in range(10):
         frames.append(sorted([list(p) for p in cells]))
         cells = step(cells, hidden)
-    return dict(
-        hidden=hidden,
-        trace=trace,
-        frames=frames,
-        rle=body,
-        uniform_baseline=0.25,
-        accepted=choices == [hidden],
-    )
+    return {
+        "hidden": hidden,
+        "trace": trace,
+        "frames": frames,
+        "rle": body,
+        "uniform_baseline": 0.25,
+        "accepted": choices == [hidden],
+    }

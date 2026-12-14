@@ -5,9 +5,9 @@ from random import Random
 
 from ..discovery.hypothesis import Observation, ObservationSet
 from ..discovery.symbolic_regression import fit_and_evaluate
-from .genome import rational, compose, execute
+from .genome import compose, execute, rational
 
-DEFAULT = dict(position=1, momentum=0, mass=1, spring=2, step="1/10")
+DEFAULT = {"position": 1, "momentum": 0, "mass": 1, "spring": 2, "step": "1/10"}
 
 
 def oscillator(parameters, steps):
@@ -62,23 +62,23 @@ def discover(seed):
     mse = error(model.predict)
     baseline = error(lambda x: mean)
     drift = max(abs(e - states[0][2]) for _, _, e in states)
-    return dict(
-        report=report,
-        holdout_mse=mse,
-        constant_mse=baseline,
-        energy_drift=str(drift),
-        accepted=drift == 0 and mse < baseline and mse < 0.001,
-    )
+    return {
+        "report": report,
+        "holdout_mse": mse,
+        "constant_mse": baseline,
+        "energy_drift": str(drift),
+        "accepted": drift == 0 and mse < baseline and mse < 0.001,
+    }
 
 
 def rollout(discovery):
     """Snap fitted force to a small rational lattice, then test on new initial data."""
     chosen = discovery["report"]["candidates"][0]
     if chosen["degree"] != 1:
-        return dict(accepted=False, reason="linear model required")
+        return {"accepted": False, "reason": "linear model required"}
     bias, slope = map(Q, chosen["coefficients"])
     inferred = -slope.limit_denominator(8)
-    genome = compose(dict(atom="evaluate", coefficients=[0, str(-inferred)]))
+    genome = compose({"atom": "evaluate", "coefficients": [0, str(-inferred)]})
     params = {**DEFAULT, "position": -2, "momentum": 1}
     truth = list(oscillator(params, 24))
     predicted = list(oscillator({**params, "spring": str(inferred)}, 24))
@@ -91,13 +91,13 @@ def rollout(discovery):
     errors = [float(abs(a[0] - b[0])) for a, b in zip(truth, predicted)]
     euler = [float(abs(a[0] - b)) for a, b in zip(truth, baseline)]
     trace = execute(genome, params["position"])
-    return dict(
-        genome=genome,
-        trace=trace,
-        midpoint_errors=errors,
-        euler_errors=euler,
-        accepted=discovery["accepted"]
+    return {
+        "genome": genome,
+        "trace": trace,
+        "midpoint_errors": errors,
+        "euler_errors": euler,
+        "accepted": discovery["accepted"]
         and max(errors) < 1e-5
         and sum(errors) < sum(euler)
         and Q(trace["value"]) == -params["spring"] * params["position"],
-    )
+    }

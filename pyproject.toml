@@ -27,7 +27,7 @@ superintelligence = [
     "numpy>=1.26.0",
 ]
 cloud = ["huggingface_hub>=0.25,<2"]
-test = ["pytest>=8,<10"]
+test = ["pytest>=8,<10", "sympy>=1.14,<2"]
 accelerate = ["jax"]
 scipy = ["scipy>=1.11,<2"]
 cuda12 = ["cupy-cuda12x>=13,<15; platform_system == 'Linux' or platform_system == 'Windows'"]
