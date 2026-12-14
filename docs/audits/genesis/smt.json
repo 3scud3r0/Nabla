@@ -1,0 +1,7 @@
+{
+  "status": "unsat",
+  "equivalent": true,
+  "solver": "4.16.0",
+  "formula": "(declare-fun x () Real)\n(assert (let ((a!1 (+ (* (+ (* 0.0 x) 1.0) x) 3.0)))\n  (distinct (+ (* a!1 x) 2.0) (* (+ x 1.0) (+ x 2.0)))))\n",
+  "counterexample": null
+}

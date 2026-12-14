@@ -2,6 +2,7 @@
 
 ## Começar e desenvolver
 
+- [Genesis — experimentos reproduzíveis, composição e pacotes científicos](GENESIS.md).
 - [Primeira versão local coesa — guia de uso, limites e critérios de aceite](acceptance/COHESIVE_LOCAL_ALPHA.md).
 
 Consulte as operações instaladas com `nabla catalog`; execute qualquer operação declarada com `nabla calc <operação> --arguments '{"campo":"valor"}'`. A interface desktop local usa o mesmo motor do catálogo e mostra recibos de cálculo; o fluxo de expressão/SQLite anterior permanece disponível.

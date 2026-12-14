@@ -17,6 +17,8 @@ oferece 120 famílias, incluindo 20 desafios compostos de subáreas distintas,
 erros rotulados e correções auditáveis. A gramática procedural gera explicações
 em português, com exportação TXT/MD, JSONL, SFT e DPO, sem inferência neural.
 
+[Genesis — seis experimentos reproduzíveis e seus limites](docs/GENESIS.md)
+
 ## Instalação
 
 Python **3.10–3.14**. O núcleo não tem dependências obrigatórias; instale extras

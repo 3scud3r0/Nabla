@@ -1,0 +1,590 @@
+{
+  "2882f56a7784acd1d14d94ebccd9c4c5d300495fab52bb55b8cd86ff2464d06f": [
+    [
+      "Classificacao-Pneumonia-Viral-e-Bacteriana-XRay-CNN",
+      "LICENSE"
+    ],
+    [
+      "Frontier-EDA-WebGPU-NPU-Accelerated-Architecture-Research-Lab",
+      "LICENSE"
+    ],
+    [
+      "Neural-Improvement",
+      "nexus_m/_vendor/NEUROOS_LICENSE"
+    ],
+    [
+      "NeuroOS",
+      "LICENSE"
+    ]
+  ],
+  "252a9b5253ef62277d2bb02a3a3345ae84bee178e6439e657fd08cbdc6513b3a": [
+    [
+      "Markov-Procedural",
+      "procedural.py"
+    ],
+    [
+      "Procedural",
+      "procedural.py"
+    ]
+  ],
+  "ffc6b5b61bb24ad063dfca9180b052a6533763882975b8ee8913de82d50a5600": [
+    [
+      "Nabla",
+      "legacy/current_scripts/NablaMath_All_Modules_LaTeX_Professional.py"
+    ],
+    [
+      "Nabla",
+      "legacy/single_file/NablaMath_All_Modules_LaTeX_Professional.py"
+    ],
+    [
+      "NablaMath",
+      "nablamath/core.py"
+    ]
+  ],
+  "7d7165a7cf6dd073815c9ffcb35ee7b800be6db695ddf2ff0c429cbb1e1e0978": [
+    [
+      "Nextorch",
+      "README.md"
+    ],
+    [
+      "Omega",
+      "docs/NEXTORCH_UPSTREAM.md"
+    ]
+  ],
+  "a1201e0d569e27d9ee1f83925f01464246dd01c90045ab0f33743c867aabe612": [
+    [
+      "Nextorch",
+      "examples/domain_rules.smt2"
+    ],
+    [
+      "Omega",
+      "exemplos/nextorch/domain_rules.smt2"
+    ]
+  ],
+  "1993543bd6de725b3429ce6c0b06bb4fbeafd95e01c681481d61882d208b9b0c": [
+    [
+      "Nextorch",
+      "examples/iris_workflow.py"
+    ],
+    [
+      "Omega",
+      "exemplos/nextorch/iris_workflow.py"
+    ]
+  ],
+  "3cdc14b5373c5acb4927cfa8659e0622052c91aaf0a494b2d742be7acfe0b591": [
+    [
+      "Nextorch",
+      "examples/nextorch.ows"
+    ],
+    [
+      "Omega",
+      "exemplos/nextorch/nextorch.ows"
+    ]
+  ],
+  "ecf778950bf9ffa0b218b12d5ae0474012977e7fa8da07460b781fa0020e1f09": [
+    [
+      "Nextorch",
+      "examples/render_gallery.py"
+    ],
+    [
+      "Omega",
+      "exemplos/nextorch/render_gallery.py"
+    ]
+  ],
+  "ecc0567617586a870e75a47098ea23aff5df0d77ae8ed9ce15e754364a765e6e": [
+    [
+      "Nextorch",
+      "nextorch/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/__init__.py"
+    ]
+  ],
+  "df2a483c748649ee40feb27116e2a46c13571e47bbae9c6a1104b81971a4195c": [
+    [
+      "Nextorch",
+      "nextorch/__main__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/__main__.py"
+    ]
+  ],
+  "b4d47308f5688e7cabba27147a6aae792a0de955024aa3733a638018f1e65e8a": [
+    [
+      "Nextorch",
+      "nextorch/config.py"
+    ],
+    [
+      "Omega",
+      "nextorch/config.py"
+    ]
+  ],
+  "b05743ee3a31687b0907ae8a4ed9f1bcbaa3065c10c93e6dcf863e02df512561": [
+    [
+      "Nextorch",
+      "nextorch/core/manifold.py"
+    ],
+    [
+      "Omega",
+      "nextorch/core/manifold.py"
+    ]
+  ],
+  "3042b79bbb95b80d4e868b4af18df9b2183b451803c7e93ecb52fdc77c17cd0e": [
+    [
+      "Nextorch",
+      "nextorch/core/orange_bridge.py"
+    ],
+    [
+      "Omega",
+      "nextorch/core/orange_bridge.py"
+    ]
+  ],
+  "b140f4f854909e32f5a79531eac7565474e559dd246ca4a697f052b663e92321": [
+    [
+      "Nextorch",
+      "nextorch/core/tensor.py"
+    ],
+    [
+      "Omega",
+      "nextorch/core/tensor.py"
+    ]
+  ],
+  "4a95748b1f4feed22460a816fbb8a64eaac388e1ed30be05515709c285a0d729": [
+    [
+      "Nextorch",
+      "nextorch/engine/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/engine/__init__.py"
+    ]
+  ],
+  "301368a55ef0e9d43f660632e1aa6cff6df9ab2a08677cc868b5b23c29f39ea0": [
+    [
+      "Nextorch",
+      "nextorch/engine/dynamic_depth.py"
+    ],
+    [
+      "Omega",
+      "nextorch/engine/dynamic_depth.py"
+    ]
+  ],
+  "19f3bcd1a0620d937ee00d888d30b739cc8c7931b83714738e15742d184b0dcc": [
+    [
+      "Nextorch",
+      "nextorch/engine/latent_ttc.py"
+    ],
+    [
+      "Omega",
+      "nextorch/engine/latent_ttc.py"
+    ]
+  ],
+  "ab6c10ecf8ddae1f6c1cd429bdc29c6321c9da07df8355d1648260f81ee488b2": [
+    [
+      "Nextorch",
+      "nextorch/evolution/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/evolution/__init__.py"
+    ]
+  ],
+  "ff2cd39840b2b4fac9d9fd5d486f828a08a9c8dc8b9dd221b73512e1866ef6dd": [
+    [
+      "Nextorch",
+      "nextorch/evolution/loop.py"
+    ],
+    [
+      "Omega",
+      "nextorch/evolution/loop.py"
+    ]
+  ],
+  "aebdff30775eaa506917a993afd5f89c24adb3a26bc969b50c695066888a454b": [
+    [
+      "Nextorch",
+      "nextorch/evolution/net2net.py"
+    ],
+    [
+      "Omega",
+      "nextorch/evolution/net2net.py"
+    ]
+  ],
+  "0a644ec169e16947f94288ef0dbe3f96531815d013465bca6ede4a5697c12b35": [
+    [
+      "Nextorch",
+      "nextorch/evolution/replay_buffer.py"
+    ],
+    [
+      "Omega",
+      "nextorch/evolution/replay_buffer.py"
+    ]
+  ],
+  "edf52f617a9376d2fab7f34a597db44e14cb30e3ed0af410169e9fa769ddf501": [
+    [
+      "Nextorch",
+      "nextorch/formal/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/formal/__init__.py"
+    ]
+  ],
+  "78032e943644d86ab30aaab4b8bb5bd437ddd254f269a892c45c945e4baad3c4": [
+    [
+      "Nextorch",
+      "nextorch/formal/barrier.py"
+    ],
+    [
+      "Omega",
+      "nextorch/formal/barrier.py"
+    ]
+  ],
+  "75d65df2411f131a5aabd11f15c15366c354ceb30a12e29b251da2418e108957": [
+    [
+      "Nextorch",
+      "nextorch/formal/lean_bridge.py"
+    ],
+    [
+      "Omega",
+      "nextorch/formal/lean_bridge.py"
+    ]
+  ],
+  "8c12f94707cb2865117da7ff57cc437ef9573ee5f506ab5883beb1a5778d92a4": [
+    [
+      "Nextorch",
+      "nextorch/formal/z3_gateway.py"
+    ],
+    [
+      "Omega",
+      "nextorch/formal/z3_gateway.py"
+    ]
+  ],
+  "08f998b88d8b282a83827f91a6d9d5aef41e2a314ed7b004f4650e65499f2b56": [
+    [
+      "Nextorch",
+      "nextorch/interpretability/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/interpretability/__init__.py"
+    ]
+  ],
+  "3cee1d4fbf2281db155ddd786fa7cf2bfe7879c9e75e6eaed7871ce4c2f75fbc": [
+    [
+      "Nextorch",
+      "nextorch/interpretability/pid_sparsity.py"
+    ],
+    [
+      "Omega",
+      "nextorch/interpretability/pid_sparsity.py"
+    ]
+  ],
+  "1ca20bb224b2e0062a63241052d118a1fa1f5aa3066b18f7ca8e36cb736242e3": [
+    [
+      "Nextorch",
+      "nextorch/interpretability/sae.py"
+    ],
+    [
+      "Omega",
+      "nextorch/interpretability/sae.py"
+    ]
+  ],
+  "cfb375b0821fb0cf05c706430ff7c6e92ffd9df7221401de7f820bf682280233": [
+    [
+      "Nextorch",
+      "nextorch/interpretability/vocabulary.py"
+    ],
+    [
+      "Omega",
+      "nextorch/interpretability/vocabulary.py"
+    ]
+  ],
+  "321f40d06ee728f86953bad228567c4eee17b3c034e61ec00d8af2d6465369c8": [
+    [
+      "Nextorch",
+      "nextorch/model.py"
+    ],
+    [
+      "Omega",
+      "nextorch/model.py"
+    ]
+  ],
+  "390bc56ea93b0869a6a17ce234f98ac05cd1f86d5c836ed59cd1a891cb392594": [
+    [
+      "Nextorch",
+      "nextorch/orange/OWFormalLoopMonitor.py"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/OWFormalLoopMonitor.py"
+    ]
+  ],
+  "78484a11e0d77ebbc235c11d2898ce792d9ca0518d6e532dcbea09ac316ab252": [
+    [
+      "Nextorch",
+      "nextorch/orange/OWLatentInspector.py"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/OWLatentInspector.py"
+    ]
+  ],
+  "50015432356db651747bb6af428aebee9d80d9ef14fa8df4862598f8ffd4efad": [
+    [
+      "Nextorch",
+      "nextorch/orange/OWNextorchSynthesizer.py"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/OWNextorchSynthesizer.py"
+    ]
+  ],
+  "3e00dd4c4f7dbe3e527c58e319a31921cdc9cd7dee72ca34805f9127d90a85d3": [
+    [
+      "Nextorch",
+      "nextorch/orange/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/__init__.py"
+    ]
+  ],
+  "640a6ce25f4362c1cba5da88af1967c82712380ac40aaf8e2cee988f1a75fd76": [
+    [
+      "Nextorch",
+      "nextorch/orange/icons/formal.svg"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/icons/formal.svg"
+    ]
+  ],
+  "b149b6dab8ba60bcb802a120153fd55108da1122d7a513e4f2004c367b3d9d05": [
+    [
+      "Nextorch",
+      "nextorch/orange/icons/inspector.svg"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/icons/inspector.svg"
+    ]
+  ],
+  "e3f89a5a32c46582fac58930771732b482ad48c0ec8e5e9c1d6020874d6eee12": [
+    [
+      "Nextorch",
+      "nextorch/orange/icons/nextorch.svg"
+    ],
+    [
+      "Nextorch",
+      "nextorch/orange/icons/synthesizer.svg"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/icons/nextorch.svg"
+    ],
+    [
+      "Omega",
+      "nextorch/orange/icons/synthesizer.svg"
+    ]
+  ],
+  "ee37356da58b2b8a580ff266d99d9c5d3f8f416d1a3eff126646cceced5c4d81": [
+    [
+      "Nextorch",
+      "nextorch/synthesis/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/synthesis/__init__.py"
+    ]
+  ],
+  "1d7860f0a44bd4ecd110a0e1b6be3213fa8f2467c214558bc123206fdad84cd6": [
+    [
+      "Nextorch",
+      "nextorch/synthesis/gflownet.py"
+    ],
+    [
+      "Omega",
+      "nextorch/synthesis/gflownet.py"
+    ]
+  ],
+  "bd1a8a542170199cc2f0a66f54fbabf9a555694bbc5c502ccba7c57718a5cb5c": [
+    [
+      "Nextorch",
+      "nextorch/synthesis/jit_compiler.py"
+    ],
+    [
+      "Omega",
+      "nextorch/synthesis/jit_compiler.py"
+    ]
+  ],
+  "ccc9bf0732521d1316a328e1b65399c7647b6c72a764e21911c47124774c83b3": [
+    [
+      "Nextorch",
+      "nextorch/synthesis/space.py"
+    ],
+    [
+      "Omega",
+      "nextorch/synthesis/space.py"
+    ]
+  ],
+  "fff7cb4df20287ac1c990448a604fb724f8b3b0ed66432a10de93cfe80a9bf67": [
+    [
+      "Nextorch",
+      "nextorch/synthesis/triton_kernels.py"
+    ],
+    [
+      "Omega",
+      "nextorch/synthesis/triton_kernels.py"
+    ]
+  ],
+  "69ad5f209505cba107200c037e23ac054025641f1f719613fe0fa8cdb48fe7f2": [
+    [
+      "Nextorch",
+      "nextorch/verifier/__init__.py"
+    ],
+    [
+      "Omega",
+      "nextorch/verifier/__init__.py"
+    ]
+  ],
+  "ebac685f3ccf6ec868e032e511f90219e1a2ecb7322eb3e9160fd9d4257f0d0e": [
+    [
+      "Nextorch",
+      "nextorch/verifier/curvature.py"
+    ],
+    [
+      "Omega",
+      "nextorch/verifier/curvature.py"
+    ]
+  ],
+  "629dae5584d1fc39832ca946dfcef2c21d8f24af657aae11707bba066a76aff0": [
+    [
+      "Nextorch",
+      "nextorch/verifier/mup.py"
+    ],
+    [
+      "Omega",
+      "nextorch/verifier/mup.py"
+    ]
+  ],
+  "2cdd8fed55312698d094814eb66452ece81f85272fc3b92bc6cb8de77d16a339": [
+    [
+      "Nextorch",
+      "nextorch/verifier/zerocost.py"
+    ],
+    [
+      "Omega",
+      "nextorch/verifier/zerocost.py"
+    ]
+  ],
+  "02980bb3031851883a041e5cc7d29d1fcc22d88055e80bb824d6de84dccb0136": [
+    [
+      "Nextorch",
+      "tests/conftest.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/conftest.py"
+    ]
+  ],
+  "d9dac93a01b40d4b34448e7128590de0340b3dfd51f13962f53cdb3729eeaddf": [
+    [
+      "Nextorch",
+      "tests/test_cli.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_cli.py"
+    ]
+  ],
+  "a51f5654c8450223d1dadd65bf8d157d5660de86b84510ff75a8c76b5ea51de8": [
+    [
+      "Nextorch",
+      "tests/test_core.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_core.py"
+    ]
+  ],
+  "09bfe201c8c7b9d9a2ab74f15aeff7eafd423bf974e255190d6445a0a6ebb803": [
+    [
+      "Nextorch",
+      "tests/test_engine.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_engine.py"
+    ]
+  ],
+  "4af85444ee1612ca28db438b441d9307ac703b6c3aef06b7b64c1f98adcef619": [
+    [
+      "Nextorch",
+      "tests/test_evolution.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_evolution.py"
+    ]
+  ],
+  "a76d746096e9dfcb905eefb867591137fa6ad7ae259d5e49efd1fdf21cfe7f02": [
+    [
+      "Nextorch",
+      "tests/test_formal.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_formal.py"
+    ]
+  ],
+  "838b378571a95b5c9daee18303f59e05aeccde3153e396de2e194a19ea705d40": [
+    [
+      "Nextorch",
+      "tests/test_orange_bridge.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_orange_bridge.py"
+    ]
+  ],
+  "08192bc225050457b28ce4352d02ad96c44733334550186329e16bceefab70e1": [
+    [
+      "Nextorch",
+      "tests/test_synthesis.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_synthesis.py"
+    ]
+  ],
+  "98553cc010b02a439777418f49a53f64d06e4f41e5af34a6349214b87ce7a585": [
+    [
+      "Nextorch",
+      "tests/test_verifier.py"
+    ],
+    [
+      "Omega",
+      "testes/nextorch/test_verifier.py"
+    ]
+  ],
+  "8486a10c4393cee1c25392769ddd3b2d6c242d6ec7928e1414efff7dfb2f07ef": [
+    [
+      "Nova",
+      "LICENSE"
+    ],
+    [
+      "Nova",
+      "legacy/LICENSE"
+    ],
+    [
+      "Nova",
+      "legacy/crates/nova-python/LICENSE"
+    ],
+    [
+      "Observatorio-Astrologico",
+      "LICENSE"
+    ]
+  ]
+}
