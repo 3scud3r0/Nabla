@@ -220,3 +220,99 @@ def test_public_manifest():
             seen.add(key)
             assert row["bytes"] is None or len(row["sha256"]) == 64
     assert not any(expected.values())
+
+
+def test_interventions_and_retention():
+    from nablamath.genesis.learning import intervene, trial
+
+    request = {"module": "hidden", "operation": "ablate", "indices": [0]}
+    weights = [1, 0, 1, 0, 1, 1, 0]
+    assert intervene(weights, 2, "square", request) == 4
+    assert (
+        intervene(
+            weights, 2, "square", {**request, "operation": "scale", "strength": -1}
+        )
+        == 0
+    )
+    with pytest.raises(ValueError):
+        intervene(weights, 2, "square", {**request, "indices": [-1]})
+    run = trial(42, "linear")
+    assert not run["admitted"] and run["active_weights"] == run["checkpoint"]
+
+
+def test_scalar_omega():
+    from nablamath.genesis.omega import omega
+
+    problem = "parametro x = 2; perda f = x^2; "
+    trace = omega(
+        problem
+        + "gradiente f em x; passo f em x taxa 2/1; reescrever f = x*x; mostrar f; provar (x+1)^2 == x*x+2*x+1;"
+    )
+    assert trace[2]["gradient"] == "4"
+    assert not trace[3]["accepted"]
+    assert trace[-2]["value"] == "4" and trace[-1]["equal"]
+    for extra in [
+        "reescrever f = x+1;",
+        "gradiente f em f;",
+        "perda g = x^5;",
+        "mostrar z;",
+        "import os;",
+    ]:
+        with pytest.raises(ValueError):
+            omega(problem + extra)
+
+
+def test_transitive_admission():
+    from nablamath.genesis.bridges import implication
+
+    problem = {"premises": [[0, 1], [1, 2]], "source": 0, "target": 2}
+    report = implication(problem)
+    assert report["entailed"] and verify_receipt(report["receipt"])
+    assert not implication({**problem, "target": 3})["entailed"]
+
+
+def test_persistence(tmp_path):
+    from nablamath.genesis import episodes, preserve, restore
+
+    report = experiment()
+    root = preserve(report, tmp_path)
+    assert restore(tmp_path, root) == report
+    assert preserve(report, tmp_path) == root
+    episode = episodes(report)
+    assert episode["attempts"] == report["records"]["D"]["result"]["budget"]["spent"]
+    assert episode["answer"] == episode["expected"]
+    child = next(iter(report["graph"]))
+    (tmp_path / child[:2] / child[2:]).write_bytes(b"{}")
+    with pytest.raises(ValueError):
+        restore(tmp_path, root)
+
+
+def test_historical_beta():
+    from nablamath.modules.relativity import RelativityBasics
+
+    assert RelativityBasics.lorentz_gamma(0.5) == pytest.approx(2 / 3**0.5)
+    assert RelativityBasics.time_dilation(3, 0.6) == pytest.approx(3.75)
+    with pytest.raises(ValueError):
+        RelativityBasics.lorentz_gamma(1)
+
+
+def test_telemetry():
+    from nablamath.genesis.telemetry import motion, timeline
+
+    frames = [{"time": i, "speed": i * 2, "distance": i * i} for i in range(5)]
+    for name in ("Snowy", "Flight-Simulator"):
+        r = motion(frames, name)
+        assert verify_receipt(r) and r["result"]["discrepancy"] == 0
+        with pytest.raises(ValueError):
+            motion(frames[::-1], name)
+    event = {"id": "e", "time": 1, "duration": 2, "x": 0.5, "y": 0.5, "intensity": 1}
+    show = {"events": [event], "seed": 42}
+    film = timeline(show, [0, 1, 2, 3])
+    assert film == timeline(show, [0, 1, 2, 3])
+    assert [len(f["active"]) for f in film["result"]] == [0, 1, 1, 0]
+    assert film["result"][2]["active"][0]["opacity"] == 0.5
+    assert verify_receipt(film)
+    with pytest.raises(ValueError):
+        timeline({**show, "events": [event, event]}, [1])
+    run = simulate(42)
+    assert run["online_probe_baseline"]["predictions"][0]["probability"] == 0.5

@@ -1,5 +1,6 @@
 """Equal-update comparison with a held-out grid and independent gradient check."""
 
+from math import isfinite
 from random import Random
 from statistics import mean, stdev
 
@@ -15,6 +16,34 @@ def forward(weights, x, activation):
     function = tanh if activation == "tanh" else lambda t: t * t
     hidden = [function(a * x + b) for a, b in (weights[:2], weights[2:4])]
     return hidden[0] * weights[4] + hidden[1] * weights[5] + weights[6], hidden
+
+
+def intervene(weights, x, activation, request):
+    """Apply a Neuralis InterventionSpec subset at a hidden representation."""
+    if (
+        activation not in ("square", "tanh")
+        or type(request) != dict
+        or set(request) - {"module", "operation", "indices", "strength"}
+        or request.get("module") != "hidden"
+        or request.get("operation") not in ("scale", "ablate")
+    ):
+        raise ValueError("Unsupported hidden intervention")
+    indices = request.get("indices")
+    strength = request.get("strength", 1)
+    if (
+        type(indices) != list
+        or not 1 <= len(indices) <= 2
+        or any(type(i) != int or i not in (0, 1) for i in indices)
+        or len(set(indices)) != len(indices)
+        or type(strength) not in (int, float)
+        or not -100 <= strength <= 100
+        or not isfinite(strength)
+    ):
+        raise ValueError("Invalid intervention parameters")
+    _, hidden = forward(weights, x, activation)
+    for index in indices:
+        hidden[index] *= 0 if request["operation"] == "ablate" else strength
+    return hidden[0] * weights[4] + hidden[1] * weights[5] + weights[6]
 
 
 def trial(seed, activation):
@@ -50,7 +79,24 @@ def trial(seed, activation):
     checkpoint = learn(initial, 80, loss)
     adapted = learn(checkpoint, 12, lambda *w: loss(*w, shift=0.25))
     replayed = learn(checkpoint, 12, lambda *w: (loss(*w, shift=0.25) + loss(*w)) / 2)
+    interventions = []
+    if activation != "linear":
+        for i in range(2):
+            request = {"module": "hidden", "operation": "ablate", "indices": [i]}
+            mse = mean(
+                (intervene(checkpoint, x, activation, request) - x * x) ** 2
+                for x in TEST
+            )
+            interventions.append({"request": request, "test_mse": mse})
+    # Never promote an adaptation which regresses on the retained probes.
+    proposal = min((adapted, replayed), key=lambda w: loss(*w, shift=0.25))
+    admitted = loss(*proposal) <= loss(*checkpoint) and loss(
+        *proposal, shift=0.25
+    ) < loss(*checkpoint, shift=0.25)
     return {
+        "interventions": interventions,
+        "admitted": admitted,
+        "active_weights": proposal if admitted else checkpoint.copy(),
         "seed": seed,
         "activation": activation,
         "initial": initial,
@@ -61,6 +107,7 @@ def trial(seed, activation):
         "hidden": [forward(checkpoint, x, activation)[1] for x in TEST],
         "retention": {
             "after_task": loss(*adapted),
+            "forgetting": max(0.0, loss(*adapted) - loss(*checkpoint)),
             "with_replay": loss(*replayed),
             "restored": loss(*checkpoint),
         },

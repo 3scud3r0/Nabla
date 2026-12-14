@@ -10,7 +10,8 @@ from genesis_inventory import git
 
 from nablamath.compiler.backends import compile_python
 from nablamath.genesis import candidates, procedural
-from nablamath.genesis.bridges import midline
+from nablamath.genesis.bridges import implication, midline
+from nablamath.genesis.omega import omega
 from nablamath.genesis.science import oscillator
 from nablamath.genesis.world import grammar
 from nablamath.math.statistics.multivariate import exact_least_squares
@@ -73,6 +74,13 @@ def check(root):
             mismatches.append(path)
     # The benchmark references are external to the models under evaluation.
     checks = {
+        "omega_scalar": omega(read("Omega", "exemplos/primeiro_programa.omega"))[-1][
+            "value"
+        ]
+        == "5/4",
+        "implication": implication(
+            json.loads(read("Nextorch", "examples/transitivity.json"))
+        )["entailed"],
         "quadratic": all(fn({"x": x}) == (x + 1) * (x + 2) for x in range(-50, 51)),
         "heldout_predictions": len(accepted) == 1
         and accepted[0]["predictions"] == ["-57", "25", "203"],

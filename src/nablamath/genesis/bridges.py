@@ -92,3 +92,28 @@ def midline(proof):
     return proof.get("goal") == goal and proof.get("steps") == [
         {"rule": "midline", "conclusion": goal, "premises": premises[:2], "data": {}}
     ]
+
+
+def implication(problem):
+    """Check a Nextorch implication problem by refuting source AND NOT target."""
+    from ..calc.session import CalculationSession
+
+    if type(problem) != dict or set(problem) != {"premises", "source", "target"}:
+        raise ValueError("Invalid implication problem")
+    edges = problem["premises"]
+    if (
+        type(edges) != list
+        or len(edges) > 128
+        or any(type(e) != list or len(e) != 2 for e in edges)
+    ):
+        raise ValueError("Invalid premise list")
+    source, target = problem["source"], problem["target"]
+    if any(
+        type(v) != int or not 0 <= v < 64
+        for v in [source, target] + [x for e in edges for x in e]
+    ):
+        raise ValueError("Invalid proposition")
+    clauses = [[-(a + 1), b + 1] for a, b in edges] + [[source + 1], [-(target + 1)]]
+    with CalculationSession() as session:
+        record = session.execute("sat", clauses=clauses).to_data()
+    return {"entailed": record["result"]["satisfiable"] is False, "receipt": record}

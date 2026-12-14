@@ -119,9 +119,31 @@ def simulate(seed):
         cells = step(cells, hidden)
     return {
         "hidden": hidden,
+        "online_probe_baseline": online_baseline(trace),
         "trace": trace,
         "frames": frames,
         "rle": body,
         "uniform_baseline": 0.25,
+        "budget": {
+            "initial": 4,
+            "remaining": 4 - len(trace),
+            "spent": len(trace),
+            "ledger": [1] * len(trace),
+        },
         "accepted": choices == [hidden],
     }
+
+
+def online_baseline(trace):
+    """Online logistic predictor on the same probes, scored before each update."""
+    from math import exp
+
+    weights = [0.0, 0.0, 0.0]
+    predictions = []
+    for row in trace:
+        features = [1.0, float(row["alive"]), row["neighbors"] / 8]
+        probability = 1 / (1 + exp(-sum(x * w for x, w in zip(features, weights))))
+        error = float(row["observed"]) - probability
+        predictions.append({"probability": probability, "squared_error": error**2})
+        weights = [w + 0.08 * error * x for x, w in zip(features, weights)]
+    return {"predictions": predictions, "weights": weights}
